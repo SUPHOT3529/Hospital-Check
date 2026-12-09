@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="จัดเวรพยาบาล">
 <!-- build .601: ไลบรารีล็อกเวอร์ชัน + SRI · CSP เชื่อมต่อเฉพาะ Supabase · ตัด unpkg/cdnjs -->
 <!-- build .505: 🔐 ความปลอดภัย — จำกัดแหล่งสคริปต์/การเชื่อมต่อ (CSP) · ไม่ส่ง URL ไปเว็บอื่น · กันการฝังหน้าในเว็บอื่น (clickjacking) -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-NPMF/y/5o1qPwXbOPPnd773KyW/HAMakYSbeqcBGSAc=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-1A6XsksVXD96HSIv5MeV1IzVQC0AEMMpu/fexnLHUSY=' 'sha256-W6e6XFS4KaBPOsWZNkhlVInvVH/Ma0Pmml19nU1A828=' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-NPMF/y/5o1qPwXbOPPnd773KyW/HAMakYSbeqcBGSAc=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-txy2rGh3WaHtAhiJAW0ZyAFtiw8c4Usw9vn5ciT706E=' 'sha256-jYh2ZMWSYTzhE67H20B1KLYIMKTZeLO+pCbgq8JovGI=' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <script id="nsdLS">/* ส่วนที่ 2: แยกที่เก็บในเครื่องต่อแผนก — หลายแผนกใช้โดเมนเดียวกัน (github.io) ไม่ปนกัน */(function(){try{var R=window.localStorage;if(!R||window.__nsdRawLS)return;var seg=(location.pathname.split("/").filter(Boolean)[0]||"");if(/\.html?$/i.test(seg))seg="";var P="nsd@"+seg+"|";function ks(){var a=[];for(var i=0;i<R.length;i++){var k=R.key(i);if(k&&k.indexOf(P)===0)a.push(k.slice(P.length));}return a;}var api={getItem:function(k){return R.getItem(P+k);},setItem:function(k,v){R.setItem(P+k,String(v));},removeItem:function(k){R.removeItem(P+k);},key:function(i){var a=ks();return i>=0&&i<a.length?a[i]:null;},clear:function(){ks().forEach(function(k){R.removeItem(P+k);});}};var px=new Proxy(api,{get:function(t,k){if(k==="length")return ks().length;if(typeof k!=="string")return undefined;if(Object.prototype.hasOwnProperty.call(api,k))return api[k];var v=R.getItem(P+k);return v===null?undefined:v;},set:function(t,k,v){if(typeof k==="string")R.setItem(P+k,String(v));return true;},deleteProperty:function(t,k){if(typeof k==="string")R.removeItem(P+k);return true;},has:function(t,k){return typeof k==="string"&&(k in api||R.getItem(P+k)!==null);},ownKeys:function(){return ks();},getOwnPropertyDescriptor:function(t,k){if(typeof k!=="string")return undefined;var v=R.getItem(P+k);return v===null?undefined:{value:v,enumerable:true,configurable:true,writable:true};}});Object.defineProperty(window,"localStorage",{configurable:true,enumerable:true,get:function(){return px;}});if(window.localStorage===px){window.__nsdRawLS=R;window.__nsdLSPrefix=P;}}catch(e){}})();</script>
@@ -7937,7 +7937,7 @@ const SUPABASE_ANON_KEY = UNIT_ACTIVE.key;
 // เวอร์ชันของโปรแกรม (รูปแบบ ปปปป.ดด.วว.ครั้งที่ — เรียงตามตัวอักษรได้) ใช้ 2 อย่าง:
 // 1) เตือนให้รีโหลดเมื่อมีไฟล์ใหม่บนเว็บ (มือถือ/เบราว์เซอร์มักจำไฟล์เก่าไว้นาน)
 // 2) กันเครื่องที่ยังเปิดเวอร์ชันเก่าค้างอยู่ ไม่ให้บันทึกทับข้อมูลที่เวอร์ชันใหม่บันทึกไว้
-const APP_VERSION = '2026.12.09.708';   // เลขรุ่นภายใน (ใช้ตรวจซิงก์/อัปเดต) — เปลี่ยนทุกครั้งที่แก้โค้ด
+const APP_VERSION = '2026.12.09.709';   // เลขรุ่นภายใน (ใช้ตรวจซิงก์/อัปเดต) — เปลี่ยนทุกครั้งที่แก้โค้ด
 const APP_DISPLAY_VERSION = 'V 1.0';   // เวอร์ชันที่แสดงคงที่ 1.0 · APP_VERSION (เลข build) ยังเพิ่มทุกครั้งเพื่อให้เครื่องผู้ใช้รู้ว่ามีอัปเดต   // v.205: เวอร์ชันที่แสดงให้ผู้ใช้เห็น (คงที่)
 const SUPABASE_CONFIGURED = SUPABASE_URL.startsWith('http') && SUPABASE_ANON_KEY && SUPABASE_ANON_KEY !== 'YOUR_SUPABASE_ANON_KEY';
 let supabaseClient = null;
@@ -26241,8 +26241,12 @@ select.dd-open{outline:2px solid rgba(0,122,255,.55);outline-offset:1px}
 .subx-bar button{border:0;border-radius:10px;padding:7px 14px;font:inherit;font-weight:700;cursor:pointer;background:#d97706;color:#fff;white-space:nowrap}
 .subx-bar.grace button{background:#dc2626}
 .subx-bar button.x{background:transparent;color:inherit;padding:6px 8px;opacity:.7}
-.subx-ov{position:fixed;inset:0;z-index:99990;background:rgba(15,23,42,.72);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto;font-family:inherit}
-.subx-lock{background:#fff;color:#0f172a;border-radius:22px;max-width:420px;width:100%;padding:30px 26px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.subx-ov{position:fixed;inset:0;z-index:99990;background:linear-gradient(160deg,#2b7de6,#1759c2 55%,#0e3f95);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto;font-family:inherit}
+.subx-lock{background:#fff;color:#0f172a;border-radius:24px;max-width:440px;width:100%;padding:32px 26px 26px;text-align:center;box-shadow:0 30px 80px rgba(8,30,80,.45)}
+@media (min-width:600px){.subx-lock{max-width:520px;padding:40px 44px 34px}}
+#subxLock .subx-lock{background:#fff!important;color:#0f172a!important;border:0}#subxLock .subx-unit{color:#1a5fc4!important}#subxLock .subx-note{background:#f1f5f9!important;color:#334155!important}#subxLock .subx-note.bad{background:#fee2e2!important;color:#991b1b!important}#subxLock .subx-mut{color:#64748b!important}
+#subxLock .subx-btn{background:#fff!important;color:#0f172a!important;border:1px solid #e2e8f0!important}#subxLock .subx-btn.pri{background:linear-gradient(90deg,#2b7de6,#1a5fc4)!important;color:#fff!important;border:0!important}#subxLock .subx-btn.ghost{background:#f1f5f9!important;border:0!important;color:#475569!important}
+/* .709 */.subx-keyw{margin:12px 0 4px}.subx-keyw .uc-boxes{max-width:400px}.subx-key{display:block;width:100%;max-width:240px;margin:12px auto 6px;padding:12px;border:2px solid #94a3b8;border-radius:12px;font-size:22px;font-weight:800;letter-spacing:.25em;text-align:center;font-family:ui-monospace,monospace;color:#0f172a;background:#fff;box-sizing:border-box}.subx-key:focus{outline:none;border-color:#1a5fc4;box-shadow:0 0 0 3px rgba(26,95,196,.2)}
 .subx-ic{font-size:46px;line-height:1}
 .subx-lock h2{font-size:1.35rem;margin:10px 0 4px}
 .subx-unit{font-weight:600;color:#0e7490}
@@ -28677,6 +28681,8 @@ var qrcode = function() {
     busy = true;
     try {
       const x = await rpc('app_billing', { p_url: appUrl(), p_code: unitCode() });
+      if (x && x.gone) { busy = false; return resetEntry('gone'); }   /* .709: แผนกถูกลบจากหลังบ้าน → รีเซ็ตทางเข้า */
+      if (x && x.code_changed && unitCode()) codeChanged();
       info = x; lastAt = Date.now();
       try { localStorage.setItem(CK, JSON.stringify(Object.assign({ _at: Date.now() }, x))); } catch (e) {}
     } catch (e) {
@@ -28714,6 +28720,7 @@ var qrcode = function() {
   function showLock() {
     if (payOpen) return;
     const x = info, st = x.status;
+    if (x.lock === 'key' || !canPay()) return showPayLock(x);   /* .709 */
     const title = st === 'suspended' ? 'ระงับการใช้งาน' : st === 'cancelled' ? 'ยกเลิกการใช้งานแล้ว' : st === 'none' ? 'ยังไม่ได้สมัครใช้งาน' : x.end_at && st === 'expired' && x.plan_id == null && x.days_left != null ? 'หมดช่วงทดลองใช้' : 'หมดอายุการใช้งาน';
     const pend = x.last && x.last.status === 'pending', rej = x.last && x.last.status === 'rejected';
     const pay = canPay() && !['suspended', 'cancelled'].includes(st) && (x.plans || []).length;
@@ -28734,6 +28741,68 @@ var qrcode = function() {
     if (b('pay')) b('pay').onclick = () => openPay({});
     b('re').onclick = async () => { b('re').disabled = true; b('re').textContent = 'กำลังตรวจสอบ…'; await check(true); const r = b('re'); if (r) { r.disabled = false; r.textContent = 'ตรวจสอบอีกครั้ง'; } };
     b('out').onclick = () => { try { if (typeof handleSignOut === 'function') handleSignOut(); } catch (e) {} };
+  }
+
+  /* ---------- .709: รหัสหน่วยงาน = กุญแจปลดล็อค ---------- */
+  const PAY_MSG = 'โปรดชำระค่าบริการเพื่อเข้าใช้งานโปรแกรมจัดตารางเวรพยาบาล';
+  function showPayLock(x) {   // จอฟ้า: ผู้ใช้งานทั่วไป · รอแอดมินหอใส่รหัสใหม่
+    const keyWait = x.lock === 'key', st = x.status;
+    const canKey = keyWait && canPay();
+    let el = document.getElementById('subxLock');
+    if (!el) { el = document.createElement('div'); el.id = 'subxLock'; el.className = 'subx-ov'; document.body.appendChild(el); }
+    el.innerHTML = `<div class="subx-lock">
+      <div class="subx-ic">${keyWait ? '🔑' : '🔒'}</div>
+      <h2>${keyWait ? 'ชำระค่าบริการเรียบร้อย' : ['suspended', 'cancelled'].includes(st) ? 'ระงับการใช้งาน' : PAY_MSG}</h2>
+      <p class="subx-unit">${esc(x.dept || '')}${x.hospital ? ' · ' + esc(x.hospital) : ''}</p>
+      ${keyWait ? (canKey ? `<p class="subx-mut">ใส่รหัสหน่วยงานใหม่ที่ได้รับจากแอดมินแอพ เพื่อปลดล็อคทุกเครื่อง</p>
+          <div class="uc2 subx-keyw">${UC_CSS.replace(/#nsdSetup[^}]*}\n?/g, '')}${ucBoxes('subxKey')}</div>
+          <div id="subxKeyMsg"></div>` : '<div class="subx-note">รอแอดมินหอผู้ป่วยใส่รหัสหน่วยงานใหม่เพื่อปลดล็อค</div>')
+        : ['suspended', 'cancelled'].includes(st) ? '<div class="subx-note">ติดต่อผู้ดูแลระบบ</div>' : '<div class="subx-note">ติดต่อหัวหน้าหอผู้ป่วย</div>'}
+      <div class="subx-acts">
+        ${canKey ? '<button type="button" class="subx-btn pri" data-a="key">ปลดล็อค</button>' : ''}
+        <button type="button" class="subx-btn" data-a="re">ตรวจสอบอีกครั้ง</button>
+        <button type="button" class="subx-btn ghost" data-a="out">ออกจากระบบ</button>
+      </div></div>`;
+    const b = a => el.querySelector(`[data-a="${a}"]`);
+    const kb = el.querySelector('#subxKey') ? ucBind(el, 'subxKey', () => b('key') && b('key').click()) : null;
+    if (b('key')) b('key').onclick = async () => {
+      const m = t => { el.querySelector('#subxKeyMsg').innerHTML = t ? `<div class="subx-note bad">${t}</div>` : ''; }, code = kb.get();
+      if (code.length !== 8) { kb.bad(); return m('รหัสหน่วยงานมี 8 ตัว'); }
+      b('key').disabled = true; b('key').textContent = 'กำลังปลดล็อค…';
+      try { const r = await rpc('app_bind', { p_code: code, p_device: devId(), p_label: devLabel() });
+        if (!r || !r.found || r.url !== appUrl()) { kb.bad(); m('รหัสไม่ถูกต้อง · ตรวจตัวพิมพ์ใหญ่/เล็กอีกครั้ง'); }
+        else if (r.full) m('ลงทะเบียนครบ 3 เครื่องแล้ว · ติดต่อแอดมินแอพ');
+        else { const c = conn(); saveConn(Object.assign(c, { url: r.url, key: r.key, link: r.link || c.link || '', code: r.code, dept: r.dept, hospital: r.hospital, dev: devId() })); await check(true); return; }
+      } catch (e) { m(/rate_limited/.test(e.message) ? 'ลองหลายครั้งเกินไป รอสักครู่' : 'เชื่อมต่อไม่ได้ ตรวจอินเทอร์เน็ต'); }
+      const k = b('key'); if (k) { k.disabled = false; k.textContent = 'ปลดล็อค'; }
+    };
+    b('re').onclick = async () => { b('re').disabled = true; b('re').textContent = 'กำลังตรวจสอบ…'; await check(true); const r = b('re'); if (r) { r.disabled = false; r.textContent = 'ตรวจสอบอีกครั้ง'; } };
+    b('out').onclick = () => { try { if (typeof handleSignOut === 'function') handleSignOut(); } catch (e) {} };
+  }
+  /* แผนกถูกลบ → ล้างการเชื่อมต่อ + ข้อมูลในเครื่อง แล้วกลับหน้าใส่รหัสหน่วยงาน */
+  function resetEntry(why) {
+    try { ['smnc_main_conn', CK, 'smnc_pend_login'].forEach(k => localStorage.removeItem(k));
+      Object.keys(localStorage).filter(k => /^sb-[a-z0-9]{20}-auth-token/.test(k) || /^smnc_sub_info/.test(k)).forEach(k => localStorage.removeItem(k));
+      sessionStorage.removeItem('smnc_try_conn'); sessionStorage.setItem('smnc_reset', why || 'gone'); } catch (e) {}
+    location.reload();
+  }
+  /* รหัสหน่วยงานเปลี่ยน (ชำระหลังหมดอายุ) → เครื่องแอดมินต้องใส่รหัสใหม่ */
+  function codeChanged() {
+    const c = conn(); if (!c.code) return; delete c.code; delete c.dev; saveConn(c);
+    try { sessionStorage.setItem('smnc_reset', 'code'); } catch (e) {}
+  }
+  async function unitCheck() {   // ตรวจก่อนเข้าสู่ระบบ: แผนกยังอยู่ / รหัสยังใช้ได้
+    const c = conn(); if (!c.url) return;
+    try { const r = await rpc('app_unit_check', { p_url: c.url, p_code: c.code || null });
+      if (r && r.ok && r.gone) { resetEntry('gone'); return false; }
+      if (r && r.ok && r.found && r.code_changed && c.code) { codeChanged(); if (!me()) resetNote(); }
+    } catch (e) { /* ออฟไลน์ */ }
+  }
+  function resetNote() {   // หลังรีเซ็ต: เปิดหน้าใส่รหัสหน่วยงานพร้อมข้อความ
+    let why = ''; try { why = sessionStorage.getItem('smnc_reset') || ''; sessionStorage.removeItem('smnc_reset'); } catch (e) {}
+    if (!why) return;
+    codeScreen(); const m = document.querySelector('#nsdSetup #ucMsg');
+    if (m) m.innerHTML = `<div class="subx-note">${why === 'code' ? 'รหัสหน่วยงานเปลี่ยนแล้ว (ต่ออายุหลังหมดอายุ) · ใส่รหัสใหม่ที่ได้รับจากแอดมินแอพ' : 'หน่วยงานเดิมถูกยกเลิกแล้ว · ใส่รหัสหน่วยงานที่ได้รับจากแอดมินแอพ'}</div>`;
   }
 
   /* ---------- พร้อมเพย์ (EMVCo) ---------- */
@@ -28925,35 +28994,107 @@ var qrcode = function() {
   const devLabel = () => { const ua = navigator.userAgent || ''; const os = /iPad|Macintosh.*Mobile|Macintosh.*Touch/.test(ua) && navigator.maxTouchPoints > 1 ? 'iPad' : /iPhone/.test(ua) ? 'iPhone' : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows' : /Mac/.test(ua) ? 'Mac' : 'อื่น ๆ';
     const br = /Edg\//.test(ua) ? 'Edge' : /CriOS|Chrome\//.test(ua) ? 'Chrome' : /FxiOS|Firefox\//.test(ua) ? 'Firefox' : /Safari\//.test(ua) ? 'Safari' : ''; return (os + (br ? ' · ' + br : '')).slice(0, 60); };
   const saveConn = o => { try { localStorage.setItem('smnc_main_conn', JSON.stringify(o)); } catch (e) {} };
+  /* ---------- .709: หน้ายืนยันรหัสหน่วยงาน (8 ช่อง · ตัวพิมพ์ใหญ่/เล็ก ตัวเลข อักขระพิเศษ) ---------- */
+  const UC_OK = /[^A-Za-z0-9@#$%&*+?!=]/g;
+  const UC_ART = `<svg class="uc-art" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="ucG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6aa8ff"/><stop offset="1" stop-color="#1a5fc4"/></linearGradient><linearGradient id="ucG2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd66b"/><stop offset="1" stop-color="#e0a21b"/></linearGradient></defs>
+    <path d="M56 10 94 24v28c0 26-16 44-38 54C34 96 18 78 18 52V24Z" fill="url(#ucG1)"/><path d="M56 20 84 30v22c0 20-12 34-28 42-16-8-28-22-28-42V30Z" fill="#fff" opacity=".18"/>
+    <path d="m40 54 11 11 22-24" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="70" y="70" width="34" height="28" rx="6" fill="url(#ucG2)"/><path d="M77 70v-7a10 10 0 0 1 20 0v7" fill="none" stroke="#c98a10" stroke-width="5"/><circle cx="87" cy="83" r="4" fill="#8a5a00"/><rect x="85.5" y="84" width="3" height="7" rx="1.5" fill="#8a5a00"/></svg>`;
+  const UC_CSS = `<style>
+#nsdSetup{background:linear-gradient(160deg,#2b7de6,#1759c2 55%,#0e3f95)!important;align-items:center!important}
+#nsdSetup .ns-card.uc2{position:relative;max-width:440px;padding:0;overflow:hidden;border-radius:24px;text-align:center;background:#fff;box-shadow:0 30px 80px rgba(8,30,80,.45)}
+.uc2 .uc-grid{display:flex;flex-direction:column}
+.uc2 .uc-side{display:flex;align-items:center;gap:14px;padding:20px 22px;background:linear-gradient(135deg,#2b7de6,#1a5fc4 55%,#14489e);color:#fff;text-align:left}
+.uc2 .uc-logo{width:64px;height:64px;border-radius:16px;flex:none;background:#fff;object-fit:contain;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.uc2 .uc-side h3{margin:0;font-size:17px;font-weight:800;line-height:1.3}.uc2 .uc-side p{margin:2px 0 0;font-size:13px;opacity:.85}
+.uc2 .uc-main{padding:24px 16px 20px}
+@media (max-width:599px){#nsdSetup{padding:16px 10px!important}}
+.uc2 .uc-side .ns-tag{display:none}
+#nsdSetup .ns-card.uc2 button.ns-x{background:rgba(255,255,255,.2)!important;color:#fff!important;z-index:2}
+@media (min-width:600px){
+  #nsdSetup .ns-card.uc2{max-width:560px}
+  .uc2 .uc-side{padding:26px 30px}.uc2 .uc-logo{width:80px;height:80px;border-radius:20px}.uc2 .uc-side h3{font-size:20px}
+  .uc2 .uc-main{padding:34px 40px 30px}
+}
+@media (min-width:768px){
+  #nsdSetup .ns-card.uc2{max-width:940px}
+  .uc2 .uc-grid{display:grid;grid-template-columns:4fr 6fr;min-height:560px}
+  .uc2 .uc-side{flex-direction:column;justify-content:center;text-align:center;gap:10px;padding:48px 36px;position:relative;overflow:hidden}
+  .uc2 .uc-side::before,.uc2 .uc-side::after{content:'';position:absolute;border-radius:50%;border:2px solid rgba(255,255,255,.12)}
+  .uc2 .uc-side::before{width:340px;height:340px;top:-140px;right:-120px}.uc2 .uc-side::after{width:260px;height:260px;bottom:-120px;left:-90px}
+  .uc2 .uc-logo{width:150px;height:150px;border-radius:32px;margin-bottom:10px}
+  .uc2 .uc-side h3{font-size:24px}.uc2 .uc-side p{font-size:14px}
+  .uc2 .uc-side .ns-tag{display:block;margin-top:14px;font-size:13px;opacity:.8;line-height:1.6}
+  .uc2 .uc-main{display:flex;flex-direction:column;justify-content:center;padding:44px 36px}
+}
+@media (min-width:1024px){
+  .uc2 .uc-grid{grid-template-columns:5fr 6fr}.uc2 .uc-main{padding:44px 52px}
+  #nsdSetup .ns-card.uc2 button.ns-x{background:#f1f5f9!important;color:#475569!important}
+}
+.uc2 .uc-art{width:88px;height:88px;margin:0 auto 6px;display:block;filter:drop-shadow(0 10px 18px rgba(26,95,196,.35))}
+.uc2 h2{font-size:22px!important;font-weight:800;color:#0f172a;margin:0 0 4px!important}
+.uc2 .uc-sub{color:#64748b;font-size:14px;margin:0 0 18px;line-height:1.5}
+.uc-boxes{--g:clamp(6px,1.8vw,10px);--w:min(46px,calc((100% - 7 * var(--g)) / 8));position:relative;display:flex;justify-content:center;gap:var(--g);width:100%;max-width:420px;margin:0 auto}
+.uc-boxes .uc-c{display:flex;flex:0 0 var(--w);width:var(--w);min-width:0;height:auto;min-height:0;box-sizing:border-box;padding:0;align-items:center;justify-content:center;aspect-ratio:5/6;border:2px solid #dbe5f3;border-radius:12px;background:#f3f7fd;font:800 clamp(17px,4.6vw,22px)/1 ui-monospace,SFMono-Regular,Menlo,monospace;font-style:normal;color:#0f172a;transition:border-color .15s,box-shadow .15s}
+.uc-boxes .uc-c.on{border-color:#1a5fc4;box-shadow:0 0 0 3px rgba(26,95,196,.18);background:#fff}
+.uc-boxes .uc-c.on:empty::after{content:'';width:2px;height:22px;background:#1a5fc4;animation:ucBlink 1s steps(2) infinite}
+.uc-boxes.bad .uc-c{border-color:#f87171;background:#fef2f2}.uc-boxes.ok .uc-c{border-color:#22c55e;background:#f0fdf4}
+@keyframes ucBlink{50%{opacity:0}}
+.uc-boxes input{position:absolute!important;inset:0;width:100%!important;height:100%!important;margin:0!important;opacity:0;font-size:16px!important;border:0!important;color:transparent;caret-color:transparent;letter-spacing:2em}
+.uc2 .uc-hint{font-size:12.5px;color:#64748b;margin:10px 0 0}
+.uc2 .uc-go{display:block;width:100%;margin-top:18px;min-height:50px!important;border-radius:14px!important;background:linear-gradient(90deg,#2b7de6,#1a5fc4)!important;color:#fff!important;font-size:16px!important;box-shadow:0 10px 24px rgba(26,95,196,.3)}
+.uc2 .uc-go:disabled{opacity:.6}
+.uc2 .uc-foot{margin-top:14px;font-size:12.5px;color:#64748b;line-height:1.6}.uc2 .uc-foot button{background:none!important;min-height:0!important;padding:2px!important;color:#1a5fc4!important;font-size:12.5px!important;font-weight:700;text-decoration:underline}
+.uc2 .subx-note{margin-top:12px}
+.uc2 .uc-done{width:92px;height:92px;margin:6px auto 10px;display:block}
+</style>`;
+  const ucBoxes = id => `<div class="uc-boxes" id="${id}B">${'<span class="uc-c"></span>'.repeat(8)}<input id="${id}" maxlength="8" autocomplete="one-time-code" autocapitalize="none" autocorrect="off" spellcheck="false" inputmode="text" aria-label="รหัสหน่วยงาน 8 ตัว"></div>`;
+  function ucBind(root, id, onEnter) {   // 8 ช่อง: พิมพ์/วางได้ · แสดงตัวอักษรในแต่ละช่อง
+    const inp = root.querySelector('#' + id), wrap = root.querySelector('#' + id + 'B'), cells = wrap.querySelectorAll('.uc-c');
+    const paint = () => { const v = inp.value, f = document.activeElement === inp; cells.forEach((c, k) => { c.textContent = v[k] || ''; c.classList.toggle('on', f && k === Math.min(v.length, 7)); }); };
+    inp.addEventListener('input', () => { inp.value = inp.value.replace(UC_OK, '').slice(0, 8); wrap.classList.remove('bad'); paint(); if (onEnter.clear) onEnter.clear(); });
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') onEnter(); });
+    ['focus', 'blur', 'keyup', 'click'].forEach(ev => inp.addEventListener(ev, paint));
+    wrap.addEventListener('click', () => inp.focus()); paint();
+    return { get: () => inp.value, bad: () => { wrap.classList.add('bad'); inp.focus(); }, ok: () => wrap.classList.add('ok'), focus: () => inp.focus() };
+  }
+  const UC_DONE = `<svg class="uc-done" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l10 8 13-2 5 12 12 5-2 13 8 10-8 10 2 13-12 5-5 12-13-2-10 8-10-8-13 2-5-12-12-5 2-13-8-10 8-10-2-13 12-5 5-12 13 2Z" fill="#22c55e"/><path d="m33 51 12 12 23-25" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   function codeScreen() {
     nsdSetupShow(); const ov = document.getElementById('nsdSetup'); if (!ov) return;
-    const box = ov.querySelector('.ns-card'); if (!box || box.dataset.subx) return; box.dataset.subx = '1';
-    box.innerHTML = `<button type="button" class="ns-x" id="ucX" aria-label="ปิด">✕</button><div class="subx-uc">
-      <div class="subx-ic">🏥</div><h2>ลงทะเบียนเครื่องแอดมินหอผู้ป่วย</h2>
-      <label>รหัสหน่วยงาน<input id="ucCode" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="latin"></label>
+    const box = ov.querySelector('.ns-card'); if (!box || box.dataset.subx) return; box.dataset.subx = '1'; box.classList.add('uc2');
+    box.innerHTML = `${UC_CSS}<button type="button" class="ns-x" id="ucX" aria-label="ปิด">✕</button><div class="uc-grid">
+      <aside class="uc-side">${typeof MT_LOGO === 'string' && MT_LOGO ? `<img class="uc-logo" src="${MT_LOGO}" alt="">` : ''}<div><h3>ระบบจัดตารางเวรพยาบาล</h3><p>สำหรับแอดมินหอผู้ป่วย</p>
+        <div class="ns-tag">จัดตารางเวร คำนวณ OT<br>และบริหารกำลังคนพยาบาลครบในที่เดียว</div></div></aside>
+      <section class="uc-main" id="ucMain">${UC_ART}<h2>ยืนยันรหัสหน่วยงาน</h2>
+      <p class="uc-sub">ใส่รหัส 8 ตัวที่ได้รับจากแอดมินแอพ<br>เพื่อลงทะเบียนเครื่องแอดมินหอผู้ป่วย</p>
+      ${ucBoxes('ucCode')}
+      <p class="uc-hint">ตัวพิมพ์ใหญ่ / พิมพ์เล็ก มีผล · มีตัวเลขและอักขระพิเศษ</p>
       <div id="ucMsg"></div>
-      <button type="button" id="ucGo" class="subx-btn pri full">ถัดไป</button>
-      <div class="subx-mut">สำหรับแอดมินหอผู้ป่วยเท่านั้น · ใช้รหัสที่ได้จากแอดมินแอพ · ลงทะเบียนได้สูงสุด 3 เครื่องต่อหน่วยงาน<br>ผู้ใช้งานทั่วไปไม่ต้องใช้รหัสนี้ — ปิดหน้านี้แล้วเข้าสู่ระบบด้วยบัญชีที่แอดมินหอผู้ป่วยออกให้</div></div>`;
+      <button type="button" id="ucGo" class="uc-go">ยืนยัน</button>
+      <div class="uc-foot">ลงทะเบียนเครื่องแอดมินหอผู้ป่วยได้สูงสุด 3 เครื่องต่อหน่วยงาน</div></section></div>`;
     const $ = id => box.querySelector('#' + id), msg = (t, c) => { $('ucMsg').innerHTML = t ? `<div class="subx-note ${c || ''}">${t}</div>` : ''; };
     $('ucX').onclick = () => ov.remove();
-    $('ucCode').addEventListener('input', e => { e.target.value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8); msg(''); });
-    $('ucCode').addEventListener('keydown', e => { if (e.key === 'Enter') $('ucGo').click(); });
-    $('ucGo').onclick = async () => {
-      const b = $('ucGo'), code = $('ucCode').value.replace(/-/g, ''), dv = devId();
-      if (code.length !== 8) return msg('รหัสหน่วยงานมี 8 ตัวอักษร', 'bad');
+    const go = async () => {
+      const b = $('ucGo'), code = uc.get(), dv = devId();
+      if (code.length !== 8) { uc.bad(); return msg('รหัสหน่วยงานมี 8 ตัว', 'bad'); }
       if (!dv) return msg('เบราว์เซอร์นี้บันทึกข้อมูลในเครื่องไม่ได้ (ปิดโหมดส่วนตัวก่อน)', 'bad');
-      b.disabled = true; b.textContent = 'กำลังลงทะเบียน…';
+      b.disabled = true; b.textContent = 'กำลังตรวจสอบ…';
       try {
         const r = await rpc('app_bind', { p_code: code, p_device: dv, p_label: devLabel() });
-        if (!r || !r.found) msg('ไม่พบรหัสหน่วยงานนี้', 'bad');
+        if (!r || !r.found) { uc.bad(); msg('รหัสไม่ถูกต้อง · ตรวจตัวพิมพ์ใหญ่/เล็กอีกครั้ง', 'bad'); }
         else if (r.suspended) msg('หน่วยงานนี้ถูกระงับการใช้งาน', 'bad');
         else if (r.full) msg(`<b>${esc(r.dept)}</b> ลงทะเบียนครบ 3 เครื่องแล้ว<br>ติดต่อแอดมินแอพเพื่อยกเลิกเครื่องเดิมก่อน`, 'bad');
-        else if (r.url && r.key) { saveConn({ url: r.url, key: r.key, link: r.link || '', code: r.code, dept: r.dept, hospital: r.hospital, dev: dv }); b.textContent = 'กำลังเชื่อมต่อ…'; return location.reload(); }
-        else msg('ลงทะเบียนไม่สำเร็จ', 'bad');
+        else if (r.url && r.key) {
+          saveConn({ url: r.url, key: r.key, link: r.link || '', code: r.code, dept: r.dept, hospital: r.hospital, dev: dv }); uc.ok();
+          $('ucMain').innerHTML = `${UC_DONE}<h2>สำเร็จ!</h2><p class="uc-sub">${esc(r.dept)}${r.hospital ? '<br>' + esc(r.hospital) : ''}</p><button type="button" class="uc-go" id="ucCont">เข้าสู่ระบบ</button>`;
+          box.querySelector('#ucCont').onclick = () => location.reload(); setTimeout(() => location.reload(), 1600); return;
+        } else msg('ลงทะเบียนไม่สำเร็จ', 'bad');
       } catch (e) { msg(/rate_limited/.test(e.message) ? 'ลองหลายครั้งเกินไป รอสักครู่' : 'เชื่อมต่อไม่ได้ ตรวจอินเทอร์เน็ต', 'bad'); }
-      b.disabled = false; b.textContent = 'ถัดไป';
+      b.disabled = false; b.textContent = 'ยืนยัน';
     };
-    setTimeout(() => { const i = $('ucCode'); if (i) i.focus(); }, 100);
+    go.clear = () => msg('');
+    const uc = ucBind(box, 'ucCode', go); $('ucGo').onclick = go;
+    setTimeout(() => uc.focus(), 120);
   }
   /* เครื่องที่ยังไม่ผูกแผนก: ผู้ใช้งานเข้าสู่ระบบด้วยชื่อผู้ใช้ → หาแผนกจากสมุดรายชื่อกลาง → จำแผนก → เข้าสู่ระบบต่อ */
   const PEND = 'smnc_pend_login';
@@ -29049,7 +29190,7 @@ var qrcode = function() {
     el.textContent = c.dept + (c.hospital ? ' · ' + c.hospital : ''); card.appendChild(el);
   }
   const onReady = () => {
-    unitLabel(); unboundUI(); pendingLogin(); upgradeBind();
+    unitLabel(); unboundUI(); pendingLogin(); resetNote(); unitCheck().then(ok => { if (ok !== false) upgradeBind(); });
     if (!appUrl() || tryConn()) { const orig = window.handleLocalLogin; window.handleLocalLogin = () => unboundLogin(); window.__nsdOrigLogin = orig; }
     try { if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {}
   };
