@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="จัดเวรพยาบาล">
 <!-- build .601: ไลบรารีล็อกเวอร์ชัน + SRI · CSP เชื่อมต่อเฉพาะ Supabase · ตัด unpkg/cdnjs -->
 <!-- build .505: 🔐 ความปลอดภัย — จำกัดแหล่งสคริปต์/การเชื่อมต่อ (CSP) · ไม่ส่ง URL ไปเว็บอื่น · กันการฝังหน้าในเว็บอื่น (clickjacking) -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-NPMF/y/5o1qPwXbOPPnd773KyW/HAMakYSbeqcBGSAc=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-txy2rGh3WaHtAhiJAW0ZyAFtiw8c4Usw9vn5ciT706E=' 'sha256-jYh2ZMWSYTzhE67H20B1KLYIMKTZeLO+pCbgq8JovGI=' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-NPMF/y/5o1qPwXbOPPnd773KyW/HAMakYSbeqcBGSAc=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-txy2rGh3WaHtAhiJAW0ZyAFtiw8c4Usw9vn5ciT706E=' 'sha256-r7gQiM6Mk2iZwXsxXBXtDq76eabnj6htFNF9GPi39j4=' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <script id="nsdLS">/* ส่วนที่ 2: แยกที่เก็บในเครื่องต่อแผนก — หลายแผนกใช้โดเมนเดียวกัน (github.io) ไม่ปนกัน */(function(){try{var R=window.localStorage;if(!R||window.__nsdRawLS)return;var seg=(location.pathname.split("/").filter(Boolean)[0]||"");if(/\.html?$/i.test(seg))seg="";var P="nsd@"+seg+"|";function ks(){var a=[];for(var i=0;i<R.length;i++){var k=R.key(i);if(k&&k.indexOf(P)===0)a.push(k.slice(P.length));}return a;}var api={getItem:function(k){return R.getItem(P+k);},setItem:function(k,v){R.setItem(P+k,String(v));},removeItem:function(k){R.removeItem(P+k);},key:function(i){var a=ks();return i>=0&&i<a.length?a[i]:null;},clear:function(){ks().forEach(function(k){R.removeItem(P+k);});}};var px=new Proxy(api,{get:function(t,k){if(k==="length")return ks().length;if(typeof k!=="string")return undefined;if(Object.prototype.hasOwnProperty.call(api,k))return api[k];var v=R.getItem(P+k);return v===null?undefined:v;},set:function(t,k,v){if(typeof k==="string")R.setItem(P+k,String(v));return true;},deleteProperty:function(t,k){if(typeof k==="string")R.removeItem(P+k);return true;},has:function(t,k){return typeof k==="string"&&(k in api||R.getItem(P+k)!==null);},ownKeys:function(){return ks();},getOwnPropertyDescriptor:function(t,k){if(typeof k!=="string")return undefined;var v=R.getItem(P+k);return v===null?undefined:{value:v,enumerable:true,configurable:true,writable:true};}});Object.defineProperty(window,"localStorage",{configurable:true,enumerable:true,get:function(){return px;}});if(window.localStorage===px){window.__nsdRawLS=R;window.__nsdLSPrefix=P;}}catch(e){}})();</script>
@@ -28780,10 +28780,14 @@ var qrcode = function() {
     b('out').onclick = () => { try { if (typeof handleSignOut === 'function') handleSignOut(); } catch (e) {} };
   }
   /* แผนกถูกลบ → ล้างการเชื่อมต่อ + ข้อมูลในเครื่อง แล้วกลับหน้าใส่รหัสหน่วยงาน */
+  /* ล้างข้อมูลของหน่วยงานในเครื่อง (ตารางเวร แคช บัญชีที่ล็อกอิน) · เก็บเฉพาะรหัสเครื่องและการตั้งค่าหน้าจอ */
+  const KEEP = /^(smnc_dev_id|smnc_theme|smnc_lg|smnc_sb_mini|smnc_am_mode|schedColPrefs|shiftFilter|dRingLabel)/;
+  function wipeDeptData() {
+    try { Object.keys(localStorage).filter(k => !KEEP.test(k)).forEach(k => localStorage.removeItem(k));
+      Object.keys(sessionStorage).filter(k => k !== 'smnc_reset').forEach(k => sessionStorage.removeItem(k)); } catch (e) {}
+  }
   function resetEntry(why) {
-    try { ['smnc_main_conn', CK, 'smnc_pend_login'].forEach(k => localStorage.removeItem(k));
-      Object.keys(localStorage).filter(k => /^sb-[a-z0-9]{20}-auth-token/.test(k) || /^smnc_sub_info/.test(k)).forEach(k => localStorage.removeItem(k));
-      sessionStorage.removeItem('smnc_try_conn'); sessionStorage.setItem('smnc_reset', why || 'gone'); } catch (e) {}
+    wipeDeptData(); try { sessionStorage.setItem('smnc_reset', why || 'gone'); } catch (e) {}
     location.reload();
   }
   /* รหัสหน่วยงานเปลี่ยน (ชำระหลังหมดอายุ) → เครื่องแอดมินต้องใส่รหัสใหม่ */
@@ -28802,7 +28806,53 @@ var qrcode = function() {
     let why = ''; try { why = sessionStorage.getItem('smnc_reset') || ''; sessionStorage.removeItem('smnc_reset'); } catch (e) {}
     if (!why) return;
     codeScreen(); const m = document.querySelector('#nsdSetup #ucMsg');
-    if (m) m.innerHTML = `<div class="subx-note">${why === 'code' ? 'รหัสหน่วยงานเปลี่ยนแล้ว (ต่ออายุหลังหมดอายุ) · ใส่รหัสใหม่ที่ได้รับจากแอดมินแอพ' : 'หน่วยงานเดิมถูกยกเลิกแล้ว · ใส่รหัสหน่วยงานที่ได้รับจากแอดมินแอพ'}</div>`;
+    const T = { code: 'รหัสหน่วยงานเปลี่ยนแล้ว (ต่ออายุหลังหมดอายุ) · ใส่รหัสใหม่ที่ได้รับจากแอดมินแอพ', join: 'ลิงก์เชิญไม่ถูกต้องหรือถูกยกเลิก · ขอลิงก์ใหม่จากแอดมินหอผู้ป่วย', suspended: 'หน่วยงานนี้ถูกระงับการใช้งาน', net: 'เชื่อมต่อไม่ได้ ตรวจอินเทอร์เน็ตแล้วเปิดลิงก์อีกครั้ง' };
+    if (m) m.innerHTML = `<div class="subx-note">${T[why] || 'หน่วยงานเดิมถูกยกเลิกแล้ว · ใส่รหัสหน่วยงานที่ได้รับจากแอดมินแอพ'}</div>`;
+  }
+
+  /* ---------- .709: ลิงก์เชิญพยาบาล (?join=…) ---------- */
+  const JOIN = (() => { try { const m = /[?&]join=([A-Za-z0-9_-]{16,64})(?:&|$)/.exec(location.search); return m ? m[1] : ''; } catch (e) { return ''; } })();
+  async function joinFlow() {   // true = กำลังผูกหน่วยงาน (จะโหลดหน้าใหม่)
+    if (!JOIN) return false;
+    try { history.replaceState(null, '', location.pathname + location.search.replace(/[?&]join=[^&]*/, '').replace(/^&/, '?') + location.hash); } catch (e) {}
+    try { const r = await rpc('app_join', { p_token: JOIN });
+      if (r && r.found && r.url && r.key && !r.suspended) {
+        const c = conn(); if (c.url !== r.url) { wipeDeptData(); saveConn({ url: r.url, key: r.key, link: r.link || '', dept: r.dept, hospital: r.hospital }); }
+        location.reload(); return true; }
+      try { sessionStorage.setItem('smnc_reset', r && r.suspended ? 'suspended' : 'join'); } catch (e) {}
+    } catch (e) { try { sessionStorage.setItem('smnc_reset', 'net'); } catch (x) {} }
+    return false;
+  }
+  function gateCheck() {   // เครื่องที่ยังไม่ผูกหน่วยงาน → หน้ายืนยันรหัสหน่วยงานเท่านั้น (ไม่มีข้อมูลหน่วยงานเดิมค้าง)
+    if (appUrl() || tryConn()) return;
+    wipeDeptData();
+    let why = ''; try { why = sessionStorage.getItem('smnc_reset') || ''; } catch (e) {}
+    if (why) return resetNote();
+    codeScreen();
+  }
+  function inviteUI() {   // ปุ่มลิงก์เชิญ (เฉพาะเครื่องแอดมินที่ลงทะเบียนด้วยรหัส) ในหน้าจัดการบัญชีผู้ใช้งาน
+    const c = conn(), hd = document.querySelector('#userAccountsModalOverlay .modal-header');
+    if (!c.code || !c.dev || !hd || document.getElementById('subxInv')) return;
+    const b = document.createElement('button'); b.id = 'subxInv'; b.type = 'button'; b.textContent = '🔗 ลิงก์เชิญพยาบาล';
+    b.style.cssText = 'margin-left:auto;margin-right:8px;border:0;border-radius:10px;padding:7px 12px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#1a5fc4;color:#fff';
+    hd.insertBefore(b, hd.querySelector('.modal-close')); b.onclick = () => inviteShow(false);
+  }
+  async function inviteShow(fresh) {
+    const c = conn(); let r = null;
+    try { r = await rpc('app_invite', { p_code: c.code, p_device: c.dev, p_new: !!fresh }); } catch (e) { r = null; }
+    if (!r || !r.ok) { if (window.Swal) Swal.fire({ icon: 'warning', title: 'ขอลิงก์เชิญไม่ได้', text: r && r.error === 'not_admin_device' ? 'ใช้ได้เฉพาะเครื่องแอดมินหอผู้ป่วยที่ลงทะเบียนแล้ว' : 'ตรวจอินเทอร์เน็ตแล้วลองใหม่' }); return; }
+    const link = location.origin + location.pathname + '?join=' + r.token;
+    let qr = ''; try { const q = qrcode(0, 'M'); q.addData(link); q.make(); qr = q.createSvgTag({ cellSize: 5, margin: 2, scalable: true }); } catch (e) {}
+    if (!window.Swal) { prompt('ลิงก์เชิญพยาบาล', link); return; }
+    const res = await Swal.fire({ title: 'ลิงก์เชิญพยาบาล', width: 440,
+      html: `<div style="font-size:.88rem;color:#64748b;margin-bottom:10px">${esc(r.dept || '')}<br>ส่งลิงก์หรือให้สแกน QR · เปิดแล้วเข้าสู่ระบบด้วยชื่อผู้ใช้ของตนเอง</div>
+        ${qr ? `<div style="width:200px;height:200px;margin:0 auto 10px;background:#fff;border-radius:12px;padding:6px">${qr}</div>` : ''}
+        <input id="subxInvL" readonly value="${esc(link)}" style="width:100%;box-sizing:border-box;padding:10px;border:1px solid #cbd5e1;border-radius:10px;font-size:.8rem">
+        <div style="font-size:.75rem;color:#94a3b8;margin-top:8px">ลิงก์รั่วไหล → กด "ออกลิงก์ใหม่" ลิงก์เดิมใช้ไม่ได้ทันที (เครื่องที่เข้าแล้วใช้งานต่อได้)</div>`,
+      showCancelButton: true, showDenyButton: true, confirmButtonText: navigator.share ? 'แชร์' : 'คัดลอก', denyButtonText: 'ออกลิงก์ใหม่', cancelButtonText: 'ปิด' });
+    if (res.isConfirmed) { if (navigator.share) { try { await navigator.share({ title: 'ระบบจัดตารางเวรพยาบาล', url: link }); } catch (e) {} }
+      else { try { await navigator.clipboard.writeText(link); } catch (e) {} Swal.fire({ icon: 'success', title: 'คัดลอกแล้ว', timer: 1200, showConfirmButton: false }); } }
+    else if (res.isDenied) inviteShow(true);
   }
 
   /* ---------- พร้อมเพย์ (EMVCo) ---------- */
@@ -29062,7 +29112,8 @@ var qrcode = function() {
   function codeScreen() {
     nsdSetupShow(); const ov = document.getElementById('nsdSetup'); if (!ov) return;
     const box = ov.querySelector('.ns-card'); if (!box || box.dataset.subx) return; box.dataset.subx = '1'; box.classList.add('uc2');
-    box.innerHTML = `${UC_CSS}<button type="button" class="ns-x" id="ucX" aria-label="ปิด">✕</button><div class="uc-grid">
+    const gate = !appUrl();   /* .709: เครื่องที่ยังไม่ผูกหน่วยงาน = ต้องใส่รหัสก่อน (ปิดไม่ได้) */
+    box.innerHTML = `${UC_CSS}${gate ? '' : '<button type="button" class="ns-x" id="ucX" aria-label="ปิด">✕</button>'}<div class="uc-grid">
       <aside class="uc-side">${typeof MT_LOGO === 'string' && MT_LOGO ? `<img class="uc-logo" src="${MT_LOGO}" alt="">` : ''}<div><h3>ระบบจัดตารางเวรพยาบาล</h3><p>สำหรับแอดมินหอผู้ป่วย</p>
         <div class="ns-tag">จัดตารางเวร คำนวณ OT<br>และบริหารกำลังคนพยาบาลครบในที่เดียว</div></div></aside>
       <section class="uc-main" id="ucMain">${UC_ART}<h2>ยืนยันรหัสหน่วยงาน</h2>
@@ -29071,9 +29122,9 @@ var qrcode = function() {
       <p class="uc-hint">ตัวพิมพ์ใหญ่ / พิมพ์เล็ก มีผล · มีตัวเลขและอักขระพิเศษ</p>
       <div id="ucMsg"></div>
       <button type="button" id="ucGo" class="uc-go">ยืนยัน</button>
-      <div class="uc-foot">ลงทะเบียนเครื่องแอดมินหอผู้ป่วยได้สูงสุด 3 เครื่องต่อหน่วยงาน</div></section></div>`;
+      <div class="uc-foot">ลงทะเบียนเครื่องแอดมินหอผู้ป่วยได้สูงสุด 3 เครื่องต่อหน่วยงาน${gate ? '<br>พยาบาล: เปิดจากลิงก์เชิญที่ได้รับจากแอดมินหอผู้ป่วย' : ''}</div></section></div>`;
     const $ = id => box.querySelector('#' + id), msg = (t, c) => { $('ucMsg').innerHTML = t ? `<div class="subx-note ${c || ''}">${t}</div>` : ''; };
-    $('ucX').onclick = () => ov.remove();
+    if ($('ucX')) $('ucX').onclick = () => ov.remove();
     const go = async () => {
       const b = $('ucGo'), code = uc.get(), dv = devId();
       if (code.length !== 8) { uc.bad(); return msg('รหัสหน่วยงานมี 8 ตัว', 'bad'); }
@@ -29132,8 +29183,8 @@ var qrcode = function() {
       try { (window.__nsdOrigLogin || handleLocalLogin)(); } catch (e) {} setTimeout(() => { try { pEl.value = ''; } catch (e) {} }, 4000); };
     go();
   }
-  function unboundUI() {   // ลิงก์เล็กสำหรับแอดมินหอผู้ป่วย (ใต้ปุ่มเข้าสู่ระบบ)
-    if (appUrl() && !tryConn()) return;
+  function unboundUI() {   // .709: เลิกใช้ (เครื่องที่ยังไม่ผูก → หน้ายืนยันรหัสหน่วยงานทันที)
+    return;
     const card = document.querySelector('#authGate .auth-card'); if (!card || document.getElementById('subxAdm')) return;
     const el = document.createElement('div'); el.id = 'subxAdm';
     el.style.cssText = 'margin-top:14px;padding-top:12px;border-top:1px dashed rgba(148,163,184,.5);text-align:center';
@@ -29190,7 +29241,8 @@ var qrcode = function() {
     el.textContent = c.dept + (c.hospital ? ' · ' + c.hospital : ''); card.appendChild(el);
   }
   const onReady = () => {
-    unitLabel(); unboundUI(); pendingLogin(); resetNote(); unitCheck().then(ok => { if (ok !== false) upgradeBind(); });
+    unitLabel(); pendingLogin(); inviteUI();
+    joinFlow().then(j => { if (j) return; gateCheck(); if (appUrl()) { resetNote(); unitCheck().then(ok => { if (ok !== false) upgradeBind(); }); } });
     if (!appUrl() || tryConn()) { const orig = window.handleLocalLogin; window.handleLocalLogin = () => unboundLogin(); window.__nsdOrigLogin = orig; }
     try { if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {}
   };
