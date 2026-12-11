@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="จัดเวรพยาบาล">
 <!-- build .601: ไลบรารีล็อกเวอร์ชัน + SRI · CSP เชื่อมต่อเฉพาะ Supabase · ตัด unpkg/cdnjs -->
 <!-- build .505: 🔐 ความปลอดภัย — จำกัดแหล่งสคริปต์/การเชื่อมต่อ (CSP) · ไม่ส่ง URL ไปเว็บอื่น · กันการฝังหน้าในเว็บอื่น (clickjacking) -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-xC5kpzVrXrQiOsRBVcjT7YvZCv1x0++EMN6FIQbpwao=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-pEWhgMfLzxc5czKQsHvMP2efY1hX2pgSYcRvtHQ4Hks=' 'sha256-d/Myp4KlhitHIJtiLoyViGl7r7j2IBpwhrFYFBpvM3A=' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com https://script.google.com https://script.googleusercontent.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-xC5kpzVrXrQiOsRBVcjT7YvZCv1x0++EMN6FIQbpwao=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-3mqXKusJROX1tK8576E+D8R5fZi5riA6eKr2Nexf1GQ=' 'sha256-d/Myp4KlhitHIJtiLoyViGl7r7j2IBpwhrFYFBpvM3A=' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com https://script.google.com https://script.googleusercontent.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <script id="nsdLS">/* ส่วนที่ 2: แยกที่เก็บในเครื่องต่อแผนก — หลายแผนกใช้โดเมนเดียวกัน (github.io) ไม่ปนกัน */(function(){try{var R=window.localStorage;if(!R||window.__nsdRawLS)return;var seg=(location.pathname.split("/").filter(Boolean)[0]||"");if(/\.html?$/i.test(seg))seg="";var P="nsd@"+seg+"|";function ks(){var a=[];for(var i=0;i<R.length;i++){var k=R.key(i);if(k&&k.indexOf(P)===0)a.push(k.slice(P.length));}return a;}var api={getItem:function(k){return R.getItem(P+k);},setItem:function(k,v){R.setItem(P+k,String(v));},removeItem:function(k){R.removeItem(P+k);},key:function(i){var a=ks();return i>=0&&i<a.length?a[i]:null;},clear:function(){ks().forEach(function(k){R.removeItem(P+k);});}};var px=new Proxy(api,{get:function(t,k){if(k==="length")return ks().length;if(typeof k!=="string")return undefined;if(Object.prototype.hasOwnProperty.call(api,k))return api[k];var v=R.getItem(P+k);return v===null?undefined:v;},set:function(t,k,v){if(typeof k==="string")R.setItem(P+k,String(v));return true;},deleteProperty:function(t,k){if(typeof k==="string")R.removeItem(P+k);return true;},has:function(t,k){return typeof k==="string"&&(k in api||R.getItem(P+k)!==null);},ownKeys:function(){return ks();},getOwnPropertyDescriptor:function(t,k){if(typeof k!=="string")return undefined;var v=R.getItem(P+k);return v===null?undefined:{value:v,enumerable:true,configurable:true,writable:true};}});Object.defineProperty(window,"localStorage",{configurable:true,enumerable:true,get:function(){return px;}});if(window.localStorage===px){window.__nsdRawLS=R;window.__nsdLSPrefix=P;}}catch(e){}})();</script>
@@ -1169,6 +1169,35 @@ table.schedule.kpi-xt th.pu{background:linear-gradient(135deg,#7c3aed,#6d28d9)!i
 .kb-acts .kpi-b{justify-content:center;padding:6px 8px;min-height:34px;font-size:.77rem;text-decoration:none;white-space:nowrap}
 @media (max-width:1020px){.kb-grid{grid-template-columns:1fr}.kb-sel{max-width:none;flex:1 1 180px}}
 @media (max-width:520px){.kb-acts{grid-template-columns:1fr}}
+/* .741: งานบันทึกทีม Card Grid + Assessment Modal */
+.ktm-sel{width:100%;font-weight:700;font-size:.84rem!important;min-height:36px!important}
+.ktm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px;margin-top:4px}
+.ktm-card{background:var(--k-bg,#fff);color:var(--k-tx,#0f172a);border:1px solid var(--k-bd,#e2e8f0);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;cursor:pointer;transition:transform .12s,box-shadow .12s,border-color .12s;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+.ktm-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,23,42,.09);border-color:var(--k-pri,#0e7490)}
+.ktm-card.miss{border-left:4px solid var(--k-bad,#dc2626)}
+.ktm-card.dc{opacity:.78}
+.ktm-ch{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.ktm-pt{font-size:.95rem;display:block;line-height:1.25}
+.ktm-sub{font-size:.73rem;color:var(--k-mu)}
+.ktm-own{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;font-size:.76rem;color:var(--k-mu)}
+.ktm-dz{display:flex;flex-wrap:wrap;gap:4px}
+.ktm-prev{background:var(--k-soft,#f1f5f9);border-radius:10px;padding:8px 10px;font-size:.77rem;display:flex;flex-direction:column;gap:3px;line-height:1.35}
+.ktm-last{color:var(--k-mu);font-size:.72rem;margin-top:2px;padding-top:4px;border-top:1px dashed var(--k-bd,#e2e8f0)}
+.ktm-foot{display:flex;gap:6px;margin-top:auto;padding-top:2px}
+.ktm-foot .kpi-b{flex:1;justify-content:center;padding:5px 8px;min-height:32px;font-size:.76rem}
+.ktm-xfer{background:var(--k-wtb,#fef3c7)!important;color:var(--k-wt,#92400e)!important;border-color:var(--k-wt,#fcd34d)!important}
+.ktm-dlg{text-align:left;color:var(--k-tx,#0f172a);display:flex;flex-direction:column;gap:10px;max-height:70vh;overflow-y:auto;padding-right:2px}
+.ktm-dtop{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-size:.82rem;background:var(--k-soft,#f1f5f9);padding:8px 12px;border-radius:10px}
+.ktm-sec{border:1px solid var(--k-bd,#e2e8f0);border-left:4px solid var(--kc,#0891b2);border-radius:10px;padding:10px 12px;background:var(--k-bg,#fff)}
+.ktm-sec h5{margin:0 0 8px;font-size:.86rem;color:var(--kc,#0891b2)}
+.ktm-kvs{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px 10px}
+.ktm-kv{display:flex;flex-direction:column;font-size:.76rem}
+.ktm-kv span{color:var(--k-mu);font-size:.7rem}
+.ktm-logs{display:flex;flex-direction:column;gap:6px;max-height:220px;overflow-y:auto}
+.ktm-log{background:var(--k-soft,#f1f5f9);border-radius:8px;padding:7px 10px;font-size:.78rem;display:flex;flex-direction:column;gap:4px}
+.ktm-lbadges{display:flex;flex-wrap:wrap;gap:4px}
+.ktm-lnote{font-size:.75rem;color:var(--k-mu)}
+.ktm-dact{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;padding-top:4px}
 .kpi-back{border:1px solid #ffffff55;background:#ffffff22;color:#fff;border-radius:10px;padding:6px 12px;font:inherit;font-weight:700;cursor:pointer}
 .kc-wrap{display:grid;gap:12px;padding-bottom:70px}
 .kc-h{display:flex;align-items:center;gap:10px;margin:4px 0 0;font-size:1rem}.kc-h small{font-size:.76rem;color:var(--k-mu);font-weight:500}.kc-h .kpi-b{margin-left:auto}
@@ -8521,7 +8550,7 @@ const SUPABASE_ANON_KEY = UNIT_ACTIVE.key;
 // เวอร์ชันของโปรแกรม (รูปแบบ ปปปป.ดด.วว.ครั้งที่ — เรียงตามตัวอักษรได้) ใช้ 2 อย่าง:
 // 1) เตือนให้รีโหลดเมื่อมีไฟล์ใหม่บนเว็บ (มือถือ/เบราว์เซอร์มักจำไฟล์เก่าไว้นาน)
 // 2) กันเครื่องที่ยังเปิดเวอร์ชันเก่าค้างอยู่ ไม่ให้บันทึกทับข้อมูลที่เวอร์ชันใหม่บันทึกไว้
-const APP_VERSION = '2026.12.11.730';   // เลขรุ่นภายใน (ใช้ตรวจซิงก์/อัปเดต) — เปลี่ยนทุกครั้งที่แก้โค้ด
+const APP_VERSION = '2026.12.11.731';   // เลขรุ่นภายใน (ใช้ตรวจซิงก์/อัปเดต) — เปลี่ยนทุกครั้งที่แก้โค้ด
 const APP_DISPLAY_VERSION = 'V 1.0';   // เวอร์ชันที่แสดงคงที่ 1.0 · APP_VERSION (เลข build) ยังเพิ่มทุกครั้งเพื่อให้เครื่องผู้ใช้รู้ว่ามีอัปเดต   // v.205: เวอร์ชันที่แสดงให้ผู้ใช้เห็น (คงที่)
 const SUPABASE_CONFIGURED = SUPABASE_URL.startsWith('http') && SUPABASE_ANON_KEY && SUPABASE_ANON_KEY !== 'YOUR_SUPABASE_ANON_KEY';
 let supabaseClient = null;
@@ -11551,7 +11580,21 @@ function kpiStaffHTML() {
     ${none ? `<div class="kpi-xfoot"><div class="kpi-hint">⚠️ มี ${none} รายการที่ยังไม่ระบุผู้ดูแลหลัก (ไม่นับในรายบุคคล)</div></div>` : ''}`;
 }
 
-/* ---------- .738: 📝 งานบันทึกทีม (เฉพาะหัวหน้า — ดูงานที่พยาบาลแต่ละคนบันทึก + โอนเคส · ไม่ตัดเกรดรายบุคคล) ---------- */
+/* ---------- .741: 📝 งานบันทึกทีม (Dropdown เลือกพยาบาล + Card Grid งานผู้ป่วย + กดดูข้อมูลประเมิน) ---------- */
+let kpiTeamNurse = 'all';
+function kpiTeamCasePreview(r) {
+  const parts = [], dz = Array.isArray(r.diseases) ? r.diseases : [], h = kpiHp(r);
+  parts.push(`Braden <b>${r.braden ?? '–'}</b>${r.has_pi ? ` · แผล S${mEsc(r.pi_stage || '?')}` : ''}`);
+  if (dz.includes('_stroke')) {
+    const st = kpiStrk(r);
+    parts.push(`Stroke: <b>${mEsc(st.type || '–')}</b>${st.rtpa === 'Y' ? ` · rt-PA${st.dtn ? ' ' + mEsc(st.dtn) + 'น.' : ''}` : ''}${st.nih0 != null && st.nih0 !== '' ? ` · NIHSS ${mEsc(st.nih0)}` : ''}`);
+  }
+  if (dz.includes('_stemi')) {
+    const sm = kpiStm(r);
+    parts.push(`ACS: <b>${mEsc(sm.dx || '–')}</b>${sm.ekg10 === 'Y' ? ' · EKG≤10น.' : ''}${sm.sk === 'Y' ? ' · SK' : sm.pci === 'Y' ? ' · PCI' : ''}`);
+  }
+  return parts;
+}
 function kpiTeamHTML() {
   const R = kpiPeriodRange(), rm = kpiRange(kpiYm || kpiNowYm());
   const nurses = (state.nurses || []).filter(n => n && (n.active || (kpiRows || []).some(r => r.nurse_id === n.id)))
@@ -11565,34 +11608,169 @@ function kpiTeamHTML() {
     return { n, owned, activeNow, dcNow, logs, missing };
   }).sort((a, b) => b.activeNow.length - a.activeNow.length || b.logs - a.logs || String(a.n.name || '').localeCompare(String(b.n.name || ''), 'th'));
   const unassigned = (kpiRows || []).filter(r => !r.nurse_id && kpiActive(r, R));
-  const caseRow = r => {
+  if (kpiTeamNurse !== 'all' && kpiTeamNurse !== '_unassigned' && !rows.some(x => x.n.id === kpiTeamNurse)) kpiTeamNurse = 'all';
+  if (kpiTeamNurse === '_unassigned' && !unassigned.length) kpiTeamNurse = 'all';
+
+  const selRow = kpiTeamNurse === 'all' || kpiTeamNurse === '_unassigned' ? null : rows.find(x => x.n.id === kpiTeamNurse);
+  const cases = kpiTeamNurse === '_unassigned' ? unassigned
+    : selRow ? selRow.owned
+    : [...rows.flatMap(x => x.owned), ...unassigned];
+  const sortedCases = cases.slice().sort((a, b) => {
+    const am = !a.discharge_date && kpiMonCount(a, rm) === 0 ? 1 : 0;
+    const bm = !b.discharge_date && kpiMonCount(b, rm) === 0 ? 1 : 0;
+    if (bm !== am) return bm - am;
+    if (!!a.discharge_date !== !!b.discharge_date) return a.discharge_date ? 1 : -1;
+    return String(b.admit_date || '').localeCompare(String(a.admit_date || ''));
+  });
+
+  const totActive = kpiTeamNurse === '_unassigned' ? unassigned.filter(r => !r.discharge_date).length
+    : selRow ? selRow.activeNow.length : rows.reduce((a, x) => a + x.activeNow.length, 0) + unassigned.filter(r => !r.discharge_date).length;
+  const totDc = kpiTeamNurse === '_unassigned' ? unassigned.filter(r => r.discharge_date).length
+    : selRow ? selRow.dcNow.length : rows.reduce((a, x) => a + x.dcNow.length, 0);
+  const totLogs = kpiTeamNurse === '_unassigned' ? 0
+    : selRow ? selRow.logs : rows.reduce((a, x) => a + x.logs, 0);
+  const totMiss = sortedCases.filter(r => !r.discharge_date && kpiMonCount(r, rm) === 0).length;
+
+  const btns = [['day', 'รายวัน'], ['month', 'รายเดือน'], ['q1', 'Q1'], ['q2', 'Q2'], ['q3', 'Q3'], ['q4', 'Q4'], ['fy', 'ปีงบฯ'], ['custom', 'กำหนดเอง']];
+  const m = kpiPeriod.mode || 'month', t = kpiToday();
+  const ext = m === 'day' ? `<input type="date" class="kpi-in kb-dt" data-k="pd-day" value="${mEsc(kpiPeriod.day || t)}">`
+    : m === 'custom' ? `<input type="date" class="kpi-in kb-dt" data-k="pd-from" value="${mEsc(kpiPeriod.from || R.lo)}"><span class="kb-sep">–</span><input type="date" class="kpi-in kb-dt" data-k="pd-to" value="${mEsc(kpiPeriod.to || R.hi)}">` : '';
+
+  const opts = [
+    `<option value="all"${kpiTeamNurse === 'all' ? ' selected' : ''}>👥 ทุกคนในทีม (${rows.length} คน · ${rows.reduce((a, x) => a + x.owned.length, 0) + unassigned.length} เคส)</option>`,
+    ...(unassigned.length ? [`<option value="_unassigned"${kpiTeamNurse === '_unassigned' ? ' selected' : ''}>⚠️ ยังไม่ระบุผู้รับผิดชอบ (${unassigned.length} ราย)</option>`] : []),
+    ...rows.map(x => `<option value="${mEsc(x.n.id)}"${kpiTeamNurse === x.n.id ? ' selected' : ''}>👩‍⚕️ ${mEsc(x.n.name)} · ดูแล ${x.activeNow.length} · บันทึก ${x.logs}${x.missing.length ? ` · ⚠️ ค้าง ${x.missing.length}` : ''}</option>`)
+  ].join('');
+
+  const topBento = `<div class="kb-grid">
+    <div class="kb-box kb-flt">
+      <div class="kb-top"><div class="kb-pills"><span class="kb-lbl">📅 ช่วงเวลา</span>${btns.map(([k, lb]) => `<button type="button" class="kpi-dzc${m === k ? ' on' : ''}" style="--kc:var(--k-pri)" data-k="pd-m" data-v="${k}">${lb}</button>`).join('')}${ext}</div></div>
+      <div class="kb-meta">
+        <span class="kb-tag">📍 ${mEsc(R.label)}</span>
+        <span>กำลังดูแล <b>${totActive}</b> ราย</span>
+        <span>จำหน่าย <b>${totDc}</b> ราย</span>
+        <span>บันทึก <b>${totLogs}</b> ครั้ง</span>
+        ${totMiss ? `<span class="kpi-chip bad">⚠️ ค้างบันทึกเดือนนี้ ${totMiss} ราย</span>` : '<span class="kpi-chip ok">✓ บันทึกเดือนนี้ครบ</span>'}
+      </div>
+    </div>
+    <div class="kb-box kb-cen">
+      <div class="kb-ch"><b>👩‍⚕️ เลือกพยาบาลดูงานผู้ป่วย</b><span class="kb-ward">${selRow ? mEsc(selRow.n.position || 'พยาบาล') : 'ภาพรวมทีม'}</span></div>
+      <select class="kpi-in ktm-sel" data-k="tm-nurse" aria-label="เลือกพยาบาล">${opts}</select>
+      <div class="kb-sub">กดที่การ์ดผู้ป่วยเพื่อดูข้อมูลที่ประเมินไว้ทั้งหมด · หัวหน้าหอกด 🔄 โอนเคสได้</div>
+    </div>
+  </div>`;
+
+  const card = r => {
     const cnt = kpiMonCount(r, rm), miss = !r.discharge_date && cnt === 0;
-    const dcReas = kpiHp(r).dc && kpiHp(r).dc.reason ? ` · ${mEsc(kpiHp(r).dc.reason)}` : '';
-    return `<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;padding:6px 8px;border-top:1px solid var(--k-bd,#e2e8f0);font-size:.82rem">
-      <div><b>${mEsc(r.pt_name || '–')}</b> <small style="color:var(--k-mu)">AN ${mEsc(r.an)} · Admit ${kpiTs(r.admit_date)}${r.discharge_date ? ' · จำหน่าย ' + kpiTs(r.discharge_date) + dcReas : ' · กำลังนอน'}</small> ${kpiDzTags(r)} ${miss ? '<span class="kpi-chip bad">⚠️ ค้างบันทึกเดือนนี้</span>' : `<span class="kpi-chip ok">บันทึก ${cnt} ครั้ง</span>`}</div>
-      <div style="display:flex;gap:4px">
-        <button type="button" class="kpi-b" style="padding:3px 8px;font-size:.76rem" data-k="daily" data-id="${mEsc(r.id)}">📝 ประเมิน</button>
-        <button type="button" class="kpi-b" style="padding:3px 8px;font-size:.76rem" data-k="edit" data-id="${mEsc(r.id)}">✏️ ข้อมูลเคส</button>
-        <button type="button" class="kpi-b" style="padding:3px 8px;font-size:.76rem;background:var(--k-wtb,#fef3c7);color:var(--k-wt,#92400e);border-color:var(--k-wt,#fcd34d)" data-k="xfer" data-id="${mEsc(r.id)}">🔄 โอนเคส</button>
+    const allLogs = kpiDays1(r).slice().sort((a, b) => (b.d + (b.t || '')).localeCompare(a.d + (a.t || '')));
+    const last = allLogs[0];
+    const dcReas = kpiHp(r).dc && kpiHp(r).dc.reason ? mEsc(kpiHp(r).dc.reason) : '';
+    const owner = kpiNurse(r.nurse_id);
+    const prevs = kpiTeamCasePreview(r);
+    return `<article class="ktm-card${miss ? ' miss' : ''}${r.discharge_date ? ' dc' : ''}" data-k="tm-view" data-id="${mEsc(r.id)}" tabindex="0" role="button" aria-label="ดูข้อมูลประเมิน ${mEsc(r.pt_name || r.an)}">
+      <div class="ktm-ch">
+        <div>
+          <b class="ktm-pt">${mEsc(r.pt_name || '–')}</b>
+          <div class="ktm-sub">HN ${mEsc(r.hn || '–')} · AN ${mEsc(r.an || '–')} · Admit ${kpiTs(r.admit_date)}</div>
+        </div>
+        ${r.discharge_date ? `<span class="kpi-chip" title="${dcReas}">จำหน่าย ${kpiTs(r.discharge_date)}</span>` : miss ? '<span class="kpi-chip bad">⚠️ ค้างเดือนนี้</span>' : `<span class="kpi-chip ok">บันทึก ${cnt} ครั้ง</span>`}
       </div>
-    </div>`;
+      <div class="ktm-own">
+        <span>👩‍⚕️ ${owner ? mEsc(owner.name) : '<em style="color:var(--k-bad)">ยังไม่ระบุเจ้าของเคส</em>'}</span>
+        <span class="ktm-dz">${kpiDzTags(r)}</span>
+      </div>
+      <div class="ktm-prev">
+        ${prevs.map(p => `<div>${p}</div>`).join('')}
+        <div class="ktm-last">${last ? `🕒 ล่าสุด ${kpiTs(last.d)}${last.t ? ' ' + mEsc(last.t) : ''} (${mEsc(kpiNurseLbl(last.nurse_id))})` : '🕒 ยังไม่มีบันทึกอาการรายวัน'}</div>
+      </div>
+      <div class="ktm-foot">
+        <button type="button" class="kpi-b pri" data-k="tm-view" data-id="${mEsc(r.id)}">👁️ ดูข้อมูลประเมิน</button>
+        <button type="button" class="kpi-b" data-k="daily" data-id="${mEsc(r.id)}">📝 ประเมิน</button>
+        <button type="button" class="kpi-b ktm-xfer" data-k="xfer" data-id="${mEsc(r.id)}">🔄 โอนเคส</button>
+      </div>
+    </article>`;
   };
-  const card = x => `<details class="ka"${x.missing.length ? ' open' : ''} style="margin-bottom:8px;border:1px solid var(--k-bd,#e2e8f0);border-radius:12px;background:var(--k-bg,#fff);padding:8px 12px">
-    <summary style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;cursor:pointer;list-style:none">
-      <div><b>${mEsc(x.n.name)}</b> <small style="color:var(--k-mu)">${mEsc(x.n.position || '')}</small></div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;font-size:.78rem;align-items:center">
-        <span class="kpi-chip">กำลังดูแล ${x.activeNow.length} ราย</span>
-        <span class="kpi-chip">จำหน่ายแล้ว ${x.dcNow.length} ราย</span>
-        <span class="kpi-chip ok">บันทึก ${x.logs} ครั้ง</span>
-        ${x.missing.length ? `<span class="kpi-chip bad">⚠️ ค้างบันทึกเดือนนี้ ${x.missing.length}</span>` : ''}
+
+  return `${topBento}${sortedCases.length ? `<div class="ktm-grid">${sortedCases.map(card).join('')}</div>` : '<div class="kpi-empty">ยังไม่มีเคสผู้ป่วยของพยาบาลที่เลือกในช่วงเวลานี้</div>'}`;
+}
+function kpiTeamCaseModal(r) {
+  if (!r) return;
+  const h = kpiHp(r), dz = Array.isArray(r.diseases) ? r.diseases : [], owner = kpiNurse(r.nurse_id);
+  const dcReas = h.dc && h.dc.reason ? ` (${mEsc(h.dc.reason)})` : '';
+  const logs = kpiDays1(r).slice().sort((a, b) => (b.d + (b.t || '')).localeCompare(a.d + (a.t || '')));
+  const kv = (k, v) => v != null && v !== '' ? `<div class="ktm-kv"><span>${mEsc(k)}</span><b>${mEsc(v)}</b></div>` : '';
+  const sec = (ttl, col, body) => `<div class="ktm-sec" style="--kc:${col}"><h5>${ttl}</h5><div class="ktm-kvs">${body || '<span style="color:var(--k-mu);font-size:.8rem">ยังไม่ได้กรอกข้อมูลแบบฟอร์ม</span>'}</div></div>`;
+
+  const piBody = [
+    kv('Braden Score', r.braden),
+    kv('กลุ่มเสี่ยง', kpiRisk(r) ? 'กลุ่มเสี่ยง (≤ ' + KC().brk + ')' : 'ปกติ'),
+    kv('แผลกดทับ', r.has_pi ? `มี · Stage ${r.pi_stage || '?'} (${r.pi_source || 'ในหอ'})` : 'ไม่มีแผล'),
+    kv('เฝ้าระวัง / ป้องกัน', (h.watch ? 'เฝ้าระวังครบ ' : '') + (h.prevent ? 'ป้องกันครบ' : ''))
+  ].filter(Boolean).join('');
+
+  let extraSecs = sec('🩹 แผลกดทับ (HAPI)', '#ff006e', piBody);
+  if (dz.includes('_stroke')) {
+    const st = kpiStrk(r);
+    const stBody = [
+      kv('ประเภท Stroke', st.type), kv('Onset ≤ 4.5 ชม.', st.onset), kv('ได้รับ rt-PA', st.rtpa),
+      kv('DTN (นาที)', st.dtn), kv('คัดกรองกลืน', st.swal), kv('กายภาพ ≤ 72 ชม.', st.pt),
+      kv('BI แรกรับ / จำหน่าย', (st.bi0 ?? '–') + ' / ' + (st.bi1 ?? '–')),
+      kv('NIHSS แรกรับ / จำหน่าย', (st.nih0 ?? '–') + ' / ' + (st.nih1 ?? '–')),
+      kv('mRS แรกรับ / จำหน่าย', (st.mrs0 ?? '–') + ' / ' + (st.mrs1 ?? '–')),
+      kv('ส่งต่อ COC', st.coc)
+    ].filter(Boolean).join('');
+    extraSecs += sec('🧠 Stroke HA', '#2563eb', stBody);
+  }
+  if (dz.includes('_stemi')) {
+    const sm = kpiStm(r);
+    const smBody = [
+      kv('วินิจฉัย', sm.dx), kv('Golden ≤ 12 ชม.', sm.gold), kv('EKG ≤ 10 นาที', sm.ekg10),
+      kv('Dx ≤ 20 นาที', sm.dx20), kv('ให้ยา SK / DTN', (sm.sk || '–') + (sm.dtn ? ` (${sm.dtn} น.)` : '')),
+      kv('Primary PCI / DTB', (sm.pci || '–') + (sm.dtb ? ` (${sm.dtb} น.)` : '')),
+      kv('ACS Registry', sm.reg), kv('ส่งต่อ COC', sm.coc)
+    ].filter(Boolean).join('');
+    extraSecs += sec('❤️ STEMI / ACS', '#dc2626', smBody);
+  }
+
+  const logRows = logs.length ? logs.map(x => {
+    const cs = x.dz && x.dz._cs ? kpiCsOf(x.dz._cs) : null;
+    const note = x.note || (x.dz && x.dz._note) || '';
+    return `<div class="ktm-log">
+      <div><b>📅 ${kpiTs(x.d)}${x.t ? ' · ' + mEsc(x.t) + ' น.' : ''}</b> <small>โดย ${mEsc(kpiNurseLbl(x.nurse_id))}</small></div>
+      <div class="ktm-lbadges">
+        ${x.wound ? `<span class="kpi-chip">${mEsc(x.wound)}</span>` : ''}
+        ${x.braden != null && x.braden !== '' ? `<span class="kpi-chip">Braden ${mEsc(x.braden)}</span>` : ''}
+        ${cs ? `<span class="kpi-chip" style="background:color-mix(in srgb,${cs[3]} 15%,transparent);color:${cs[3]}">${mEsc(cs[1])} (${mEsc(cs[2])})</span>` : ''}
       </div>
-    </summary>
-    <div style="margin-top:8px">${x.owned.length ? x.owned.map(caseRow).join('') : '<div style="font-size:.8rem;color:var(--k-mu);padding:4px 0">ยังไม่มีเคสที่รับผิดชอบในช่วงเวลานี้</div>'}</div>
-  </details>`;
-  return `${kpiPeriodBar()}
-    <div style="font-size:.82rem;color:var(--k-mu);margin-bottom:8px">📌 ดูรายการผู้ป่วยและการบันทึกอาการของทีมพยาบาลแต่ละคน (เป็นการติดตามงานของหน่วยงาน ไม่ใช่การตัดเกรดรายบุคคล) — หัวหน้าหอสามารถกด <b>🔄 โอนเคส</b> เมื่อเจ้าของเคสลาหยุดหรือย้ายหอได้</div>
-    ${unassigned.length ? `<div class="ka" style="margin-bottom:10px;border:1px solid var(--k-bad,#fca5a5);border-radius:12px;background:var(--k-badb,#fef2f2);color:var(--k-tx);padding:8px 12px"><b style="color:var(--k-bad,#b91c1c)">⚠️ เคสที่ยังไม่ระบุพยาบาลผู้รับผิดชอบ (${unassigned.length} ราย)</b><div style="margin-top:6px">${unassigned.map(caseRow).join('')}</div></div>` : ''}
-    ${rows.length ? rows.map(card).join('') : '<div class="kpi-empty">ยังไม่มีรายชื่อบุคลากร</div>'}`;
+      ${note ? `<div class="ktm-lnote">${mEsc(note)}</div>` : ''}
+    </div>`;
+  }).join('') : '<div class="kpi-empty" style="padding:12px">ยังไม่มีประวัติการบันทึกอาการรายวัน</div>';
+
+  Swal.fire({
+    title: `${mEsc(r.pt_name || 'ผู้ป่วย')} (AN ${mEsc(r.an || '–')})`,
+    width: 760,
+    showConfirmButton: false,
+    showCloseButton: true,
+    html: `<div class="ktm-dlg">
+      <div class="ktm-dtop">
+        <span>HN <b>${mEsc(r.hn || '–')}</b> · Admit <b>${kpiTs(r.admit_date)}</b> · ${r.discharge_date ? `จำหน่าย <b>${kpiTs(r.discharge_date)}</b>${dcReas}` : '<b>กำลังนอน</b>'}</span>
+        <span>👩‍⚕️ ผู้รับผิดชอบ: <b>${owner ? mEsc(owner.name) : 'ยังไม่ระบุ'}</b></span>
+      </div>
+      ${extraSecs}
+      <div class="ktm-sec" style="--kc:#0891b2"><h5>📝 ประวัติการบันทึกอาการ (${logs.length} ครั้ง)</h5><div class="ktm-logs">${logRows}</div></div>
+      <div class="ktm-dact">
+        <button type="button" class="kpi-b pri" id="ktmGoDaily">📝 ประเมิน / บันทึกอาการ</button>
+        <button type="button" class="kpi-b" id="ktmGoEdit">✏️ ข้อมูลเคส / จำหน่าย</button>
+        ${kpiCanSee() ? '<button type="button" class="kpi-b ktm-xfer" id="ktmGoXfer">🔄 โอนเคส</button>' : ''}
+      </div>
+    </div>`,
+    didOpen: () => {
+      const b1 = document.getElementById('ktmGoDaily'), b2 = document.getElementById('ktmGoEdit'), b3 = document.getElementById('ktmGoXfer');
+      if (b1) b1.onclick = () => { Swal.close(); kpiDailyDlg(r); };
+      if (b2) b2.onclick = () => { Swal.close(); kpiEdit(r); };
+      if (b3) b3.onclick = () => { Swal.close(); kpiTransferCase(r); };
+    }
+  });
 }
 async function kpiTransferCase(r) {
   if (!kpiCanSee() || !r) return;
@@ -11676,6 +11854,7 @@ function kpiOnClick(e) {
   else if (k === 'dytab') { kpiDyTab = el.dataset.v; renderKpi(); }
   else if (k === 'mid-dz') { kpiAddDzMidStay((kpiRows || []).find(r => r.id === el.dataset.id)); }
   else if (k === 'copy-central') { kpiCopyCentral(); }
+  else if (k === 'tm-view') { kpiTeamCaseModal((kpiRows || []).find(r => r.id === el.dataset.id)); }
 }
 let kpiQT = 0;
 function kpiOnInput(e) {
@@ -11691,6 +11870,7 @@ function kpiOnInput(e) {
   if (el.dataset.k === 'pd-from' && e.type === 'change') { kpiPeriod.from = el.value; renderKpi(); }
   if (el.dataset.k === 'pd-to' && e.type === 'change') { kpiPeriod.to = el.value; renderKpi(); }   /* .729: ดรอปดาวโรค */
   if (el.dataset.k === 'rdzs' && e.type === 'change') { kpiRegDz = el.value; renderKpi(); }
+  if (el.dataset.k === 'tm-nurse' && e.type === 'change') { kpiTeamNurse = el.value; renderKpi(); }
   if ((el.dataset.cf || el.dataset.cfz) && (e.type === 'input' || (e.type === 'change' && el.tagName === 'SELECT'))) kpiCfgInput(el);
   if (el.dataset.ci && ((e.type === 'input' && el.tagName !== 'SELECT') || (e.type === 'change' && el.tagName === 'SELECT'))) kpiCiInput(el);   /* .729 */   /* .728 */
 }
