@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-title" content="จัดเวรพยาบาล">
 <!-- build .601: ไลบรารีล็อกเวอร์ชัน + SRI · CSP เชื่อมต่อเฉพาะ Supabase · ตัด unpkg/cdnjs -->
 <!-- build .505: 🔐 ความปลอดภัย — จำกัดแหล่งสคริปต์/การเชื่อมต่อ (CSP) · ไม่ส่ง URL ไปเว็บอื่น · กันการฝังหน้าในเว็บอื่น (clickjacking) -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-xC5kpzVrXrQiOsRBVcjT7YvZCv1x0++EMN6FIQbpwao=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-UVXwqy02R+fH49rc6Z0jdjQMBlwV1AkmXvkp4son9yo=' 'sha256-d/Myp4KlhitHIJtiLoyViGl7r7j2IBpwhrFYFBpvM3A=' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com https://script.google.com https://script.googleusercontent.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-OcKvogsy10NVzS4bg4ijQxNEUof5bFKTlSQ9XnjeKzw=' 'sha256-k9krs0Ea8ilOhJYj1qdFxWnTIHUcvEyYJpUj6jluhUM=' 'sha256-4107PfGY4j3Fl8SRNsZ7GlmLeNJ2+gp6pazMEQC2WKg=' 'sha256-xC5kpzVrXrQiOsRBVcjT7YvZCv1x0++EMN6FIQbpwao=' 'sha256-T2Kb9BPrq2MAN5GQXpycUdSvjSggueeQHN1m63I5AII=' 'sha256-zFlNWllvokOmvwl3LNZG98PctUGCQlgMtvdpCo2LzKU=' 'sha256-d/Myp4KlhitHIJtiLoyViGl7r7j2IBpwhrFYFBpvM3A=' 'sha256-aHwP3FM9ucA9czl0cjsqbQwrP54O4RI7ATaa4LH2UgQ=' 'self' https://cdn.jsdelivr.net; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.open-meteo.com https://geocoding-api.open-meteo.com https://script.google.com https://script.googleusercontent.com data: blob:; worker-src 'self' blob:; frame-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <script id="nsdLS">/* ส่วนที่ 2: แยกที่เก็บในเครื่องต่อแผนก — หลายแผนกใช้โดเมนเดียวกัน (github.io) ไม่ปนกัน */(function(){try{var R=window.localStorage;if(!R||window.__nsdRawLS)return;var seg=(location.pathname.split("/").filter(Boolean)[0]||"");if(/\.html?$/i.test(seg))seg="";var P="nsd@"+seg+"|";function ks(){var a=[];for(var i=0;i<R.length;i++){var k=R.key(i);if(k&&k.indexOf(P)===0)a.push(k.slice(P.length));}return a;}var api={getItem:function(k){return R.getItem(P+k);},setItem:function(k,v){R.setItem(P+k,String(v));},removeItem:function(k){R.removeItem(P+k);},key:function(i){var a=ks();return i>=0&&i<a.length?a[i]:null;},clear:function(){ks().forEach(function(k){R.removeItem(P+k);});}};var px=new Proxy(api,{get:function(t,k){if(k==="length")return ks().length;if(typeof k!=="string")return undefined;if(Object.prototype.hasOwnProperty.call(api,k))return api[k];var v=R.getItem(P+k);return v===null?undefined:v;},set:function(t,k,v){if(typeof k==="string")R.setItem(P+k,String(v));return true;},deleteProperty:function(t,k){if(typeof k==="string")R.removeItem(P+k);return true;},has:function(t,k){return typeof k==="string"&&(k in api||R.getItem(P+k)!==null);},ownKeys:function(){return ks();},getOwnPropertyDescriptor:function(t,k){if(typeof k!=="string")return undefined;var v=R.getItem(P+k);return v===null?undefined:{value:v,enumerable:true,configurable:true,writable:true};}});Object.defineProperty(window,"localStorage",{configurable:true,enumerable:true,get:function(){return px;}});if(window.localStorage===px){window.__nsdRawLS=R;window.__nsdLSPrefix=P;}}catch(e){}})();</script>
@@ -1248,7 +1248,15 @@ table.schedule.kpi-xt th.pu{background:linear-gradient(135deg,#7c3aed,#6d28d9)!i
 table.schedule.kpi-xt.reg tbody tr.ax-open td{background:color-mix(in srgb,var(--lc,#0e7490) 12%,var(--k-bg,#fff))!important}
 table.schedule.kpi-xt.reg tbody tr.ax-open td.kx-s1{box-shadow:inset 4px 0 0 var(--lc,#0e7490)!important}
 table.schedule.kpi-xt .kx-s{box-sizing:border-box}
-.kc-wrap{display:grid;gap:12px;padding-bottom:70px}
+.kdz-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;padding:7px 12px;border-radius:12px;background:var(--k-soft,#f1f5f9);border:1px solid var(--k-bd,#e2e8f0)}
+.kdz-ttl{font-size:.86rem;font-weight:800;color:var(--k-tx,#0f172a)}
+.kdz-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.kdz-sw{display:inline-flex;align-items:center;gap:2px;background:var(--k-bg,#fff);border:1px solid var(--k-bd,#e2e8f0);border-radius:10px;padding:2px}
+.kdz-sw button{border:0;background:transparent;color:var(--k-mu,#64748b);font:inherit;font-size:.78rem;font-weight:700;padding:5px 10px;border-radius:8px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+.kdz-sw button:hover{color:var(--k-tx,#0f172a)}
+.kdz-sw button.on{background:var(--k-pri,#0e7490);color:#fff}
+:root.dk .kdz-sw button.on{color:#04202a}
+.kc-wrap{display:grid;gap:14px;padding-bottom:16px}.kc-dzblk{border:1px solid var(--k-bd,#e2e8f0);border-top:3px solid var(--kdz,#0e7490);border-radius:14px;background:var(--k-bg,#fff);padding:12px 14px;display:grid;gap:10px}.kc-dzhead{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.kc-dzhead>span{font-size:1rem;font-weight:800}.kc-dzhead>small{font-size:.76rem;color:var(--k-mu,#64748b);font-weight:500}.kc-dzhead>.kpi-b:first-of-type{margin-left:auto}.kc-f{display:grid;gap:4px}.kc-f .kc-row{font-size:.86rem}
 .kc-h{display:flex;align-items:center;gap:10px;margin:4px 0 0;font-size:1rem}.kc-h small{font-size:.76rem;color:var(--k-mu);font-weight:500}.kc-h .kpi-b{margin-left:auto}
 .kc.kc-page{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .kz-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -8599,7 +8607,7 @@ const SUPABASE_ANON_KEY = UNIT_ACTIVE.key;
 // เวอร์ชันของโปรแกรม (รูปแบบ ปปปป.ดด.วว.ครั้งที่ — เรียงตามตัวอักษรได้) ใช้ 2 อย่าง:
 // 1) เตือนให้รีโหลดเมื่อมีไฟล์ใหม่บนเว็บ (มือถือ/เบราว์เซอร์มักจำไฟล์เก่าไว้นาน)
 // 2) กันเครื่องที่ยังเปิดเวอร์ชันเก่าค้างอยู่ ไม่ให้บันทึกทับข้อมูลที่เวอร์ชันใหม่บันทึกไว้
-const APP_VERSION = '2026.12.11.739';   // เลขรุ่นภายใน (ใช้ตรวจซิงก์/อัปเดต) — เปลี่ยนทุกครั้งที่แก้โค้ด
+const APP_VERSION = '2026.12.11.742';   // เลขรุ่นภายใน (ใช้ตรวจซิงก์/อัปเดต) — เปลี่ยนทุกครั้งที่แก้โค้ด
 const APP_DISPLAY_VERSION = 'V 1.0';   // เวอร์ชันที่แสดงคงที่ 1.0 · APP_VERSION (เลข build) ยังเพิ่มทุกครั้งเพื่อให้เครื่องผู้ใช้รู้ว่ามีอัปเดต   // v.205: เวอร์ชันที่แสดงให้ผู้ใช้เห็น (คงที่)
 const SUPABASE_CONFIGURED = SUPABASE_URL.startsWith('http') && SUPABASE_ANON_KEY && SUPABASE_ANON_KEY !== 'YOUR_SUPABASE_ANON_KEY';
 let supabaseClient = null;
@@ -10498,7 +10506,7 @@ function switchTab(tabName) {
   if (tabName === 'accounts') { renderAccountsPage('admin', 'accPage'); if (supabaseClient && currentUser) syncAuthUsersFromCloud().then(ok => { if (ok) renderAccountsPage(); }); }   // build .208
   if (tabName === 'requests') renderRequestDay(true);
   if (tabName === 'swaps') { swMonth = swNowMonth(); swTableView = null; swPartnerView = null; swBatch = null; swSelDay = null; renderSwaps(true); }   // v.179 · build .228: เข้าเมนู = เดือนปัจจุบัน
-  if (tabName === 'kpi') { if (!kpiYm) kpiYm = kpiNowYm(); renderKpi(true); }   /* .723: 📈 KPI */
+  if (tabName === 'kpi') { if (!kpiYm) kpiYm = kpiNowYm(); if (typeof kpiResetLanding === 'function') kpiResetLanding(); renderKpi(true); }   /* .723: 📈 KPI */
   fitTablesToViewport();
 }
 
@@ -10674,7 +10682,8 @@ function kpiStrokeCalcRange(R) {
   }).filter(v => v != null && Number.isFinite(v));
   const bedDays = losArr.reduce((a, b) => a + b, 0);
   const alos = losArr.length ? bedDays / losArr.length : null;
-  const on45 = ischL.filter(x => x.s.onset != null && x.s.onset !== '' && +x.s.onset <= 4.5).length;
+  const sc = KC().stroke;
+  const on45 = ischL.filter(x => x.s.onset != null && x.s.onset !== '' && +x.s.onset <= sc.onsetH).length;
   const rtpaL = S.filter(x => x.s.rtpa === 'ได้รับยา rt-PA');
   const rtpa = rtpaL.length;
   const dtnVals = rtpaL.map(x => +x.s.dtn).filter(v => Number.isFinite(v) && v > 0);
@@ -10724,7 +10733,7 @@ function kpiStrokeCalcRange(R) {
 }
 
 function kpiStrokeSumHTML() {
-  const fy = kpiFyOf(kpiYm || kpiNowYm()), R = kpiPeriodRange();
+  const fy = kpiFyOf(kpiYm || kpiNowYm()), R = kpiPeriodRange(), sc = KC().stroke;
   const months = [];
   for (let i = 0; i < 12; i++) {
     const m = (9 + i) % 12 + 1, yBE = m >= 10 ? fy - 1 : fy;
@@ -10742,43 +10751,43 @@ function kpiStrokeSumHTML() {
     ['1.4', 'ผู้ป่วยรับกลับฟื้นฟู (Step-down care จาก รพ.ชลบุรี) (ราย)', 'ติดตาม', c => c.step, false, false, null],
     ['1.5', 'ผู้ป่วย Recurrent Stroke (เป็นซ้ำ) (ราย)', 'ลดลง', c => c.rec, false, false, null],
     ['1.6', 'ผลรวมวันนอนสะสม (Bed-days) (วัน)', '-', c => c.bedDays, false, false, null],
-    ['1.7', 'ระยะเวลาวันนอนเฉลี่ย (ALOS) (วัน)', '≤ 4.0 วัน', c => c.alos, false, true, v => v <= 4],
+    ['1.7', 'ระยะเวลาวันนอนเฉลี่ย (ALOS) (วัน)', `≤ ${sc.alos} วัน`, c => c.alos, false, true, v => v <= sc.alos],
     ['H', 'หมวดที่ 2: ระบบ Stroke Fast-track และการรักษาเฉพาะโรค (Acute Stroke Care & rt-PA Network)'],
-    ['2.1', 'ร้อยละ Ischemic Stroke ที่มาถึง รพ. ภายใน 4.5 ชม. (%)', '≥ 40%', c => c.on45Pct, true, false, v => v >= 40],
+    ['2.1', `ร้อยละ Ischemic Stroke ที่มาถึง รพ. ภายใน ${sc.onsetH} ชม. (%)`, `≥ ${sc.on45Pct}%`, c => c.on45Pct, true, false, v => v >= sc.on45Pct],
     ['2.2', 'จำนวนผู้ป่วย Stroke ที่ได้รับยา rt-PA (ราย)', 'ติดตาม', c => c.rtpa, false, false, null],
-    ['2.3', 'ร้อยละผู้ป่วย Ischemic Stroke ที่ได้รับยา rt-PA (%)', '≥ 10%', c => c.rtpaPct, true, false, v => v >= 10],
-    ['2.4', 'Door to Needle Time (DTN) ≤ 60 นาที (%)', '≥ 80%', c => c.dtn60Pct, true, false, v => v >= 80],
-    ['2.5', 'Door to Needle Time (DTN) ≤ 45 นาที (%)', '≥ 50%', c => c.dtn45Pct, true, false, v => v >= 50],
-    ['2.6', 'ระยะเวลาเฉลี่ย Door to Needle Time (นาที)', '≤ 45 นาที', c => c.dtnAvg, false, true, v => v <= 45],
-    ['2.7', 'ระยะเวลาเฉลี่ยรายงานผล Lab (Door to Lab) (นาที)', '≤ 30 นาที', c => c.labAvg, false, true, v => v <= 30],
-    ['2.8', 'ร้อยละการเกิด Bleeding หลังได้รับยา rt-PA (%)', '≤ 6%', c => c.bleedPct, true, false, v => v <= 6],
+    ['2.3', 'ร้อยละผู้ป่วย Ischemic Stroke ที่ได้รับยา rt-PA (%)', `≥ ${sc.rtpaPct}%`, c => c.rtpaPct, true, false, v => v >= sc.rtpaPct],
+    ['2.4', 'Door to Needle Time (DTN) ≤ 60 นาที (%)', `≥ ${sc.dtn60Pct}%`, c => c.dtn60Pct, true, false, v => v >= sc.dtn60Pct],
+    ['2.5', 'Door to Needle Time (DTN) ≤ 45 นาที (%)', `≥ ${sc.dtn45Pct}%`, c => c.dtn45Pct, true, false, v => v >= sc.dtn45Pct],
+    ['2.6', 'ระยะเวลาเฉลี่ย Door to Needle Time (นาที)', `≤ ${sc.dtnAvg} นาที`, c => c.dtnAvg, false, true, v => v <= sc.dtnAvg],
+    ['2.7', 'ระยะเวลาเฉลี่ยรายงานผล Lab (Door to Lab) (นาที)', `≤ ${sc.labAvg} นาที`, c => c.labAvg, false, true, v => v <= sc.labAvg],
+    ['2.8', 'ร้อยละการเกิด Bleeding หลังได้รับยา rt-PA (%)', `≤ ${sc.bleedPct}%`, c => c.bleedPct, true, false, v => v <= sc.bleedPct],
     ['2.9', 'การเข้าถึง Mechanical Thrombectomy (ราย)', 'ตามข้อบ่งชี้', c => c.mt, false, false, null],
-    ['2.10', 'ระยะเวลาเฉลี่ยส่งต่อไป รพ.ศูนย์ (Door to Refer) (นาที)', '≤ 60 นาที', c => c.refAvg, false, true, v => v <= 60],
+    ['2.10', 'ระยะเวลาเฉลี่ยส่งต่อไป รพ.ศูนย์ (Door to Refer) (นาที)', `≤ ${sc.refAvg} นาที`, c => c.refAvg, false, true, v => v <= sc.refAvg],
     ['H', 'หมวดที่ 3: การประเมินความเสี่ยงและโรคร่วม (Risk Profile & Secondary Prevention)'],
     ['3.1', 'โรคความดันโลหิตสูง (HT) ร่วมด้วย (ราย)', 'ติดตาม', c => c.ht, false, false, null],
     ['3.2', 'โรคเบาหวาน (DM) ร่วมด้วย (ราย)', 'ติดตาม', c => c.dm, false, false, null],
     ['3.3', 'มีทั้ง HT และ DM ร่วมกัน (ราย)', 'ติดตาม', c => c.htdm, false, false, null],
     ['3.4', 'โรคหัวใจร่วมด้วย (Heart Disease) (ราย)', 'ติดตาม', c => c.hd, false, false, null],
     ['3.5', 'ภาวะน้ำหนักเกิน (BMI > 25) (ราย)', 'ติดตาม', c => c.bmi, false, false, null],
-    ['3.6', 'ผู้สูบบุหรี่ที่ส่งต่อคลินิกเลิกบุหรี่ (%)', '100%', c => c.quitPct, true, false, v => v >= 100],
+    ['3.6', 'ผู้สูบบุหรี่ที่ส่งต่อคลินิกเลิกบุหรี่ (%)', `${sc.quitPct}%`, c => c.quitPct, true, false, v => v >= sc.quitPct],
     ['H', 'หมวดที่ 4: คุณภาพการพยาบาลและความปลอดภัยในหอผู้ป่วย (SIMPLE)'],
-    ['4.1', 'อัตราการคัดกรองการกลืนก่อนให้อาหาร/น้ำ/ยา (%)', '100%', c => c.swalPct, true, false, v => v >= 100],
-    ['4.2', 'อัตราได้รับการประเมิน/ทำกายภาพบำบัด ≤ 72 ชม. (%)', '≥ 90%', c => c.ptPct, true, false, v => v >= 90],
-    ['4.3', 'อัตราได้รับสุขศึกษาโรคหลอดเลือดสมองขณะนอน รพ. (%)', '100%', c => c.eduPct, true, false, v => v >= 100],
+    ['4.1', 'อัตราการคัดกรองการกลืนก่อนให้อาหาร/น้ำ/ยา (%)', `${sc.swalPct}%`, c => c.swalPct, true, false, v => v >= sc.swalPct],
+    ['4.2', 'อัตราได้รับการประเมิน/ทำกายภาพบำบัด ≤ 72 ชม. (%)', `≥ ${sc.ptPct}%`, c => c.ptPct, true, false, v => v >= sc.ptPct],
+    ['4.3', 'อัตราได้รับสุขศึกษาโรคหลอดเลือดสมองขณะนอน รพ. (%)', `${sc.eduPct}%`, c => c.eduPct, true, false, v => v >= sc.eduPct],
     ['4.4', 'ปอดอักเสบจากการสำลักใน Ward (Pneumonia) (ราย)', '0 ราย', c => c.pneu, false, false, v => v === 0],
     ['4.5', 'ติดเชื้อทางเดินปัสสาวะใน Ward (CAUTI) (ราย)', '0 ราย', c => c.cauti, false, false, v => v === 0],
     ['4.6', 'แผลกดทับระดับ 2 ขึ้นไปใน Ward (Bedsore) (ราย)', '0 ราย', c => c.pi2, false, false, v => v === 0],
     ['4.7', 'พลัดตกหกล้มขณะนอน รพ. (Fall) (ราย)', '0 ราย', c => c.fall, false, false, v => v === 0],
-    ['4.8', 'อัตราตายผู้ป่วย Ischemic Stroke ในหอผู้ป่วย (%)', '< 5%', c => c.deadIschPct, true, false, v => v < 5],
+    ['4.8', 'อัตราตายผู้ป่วย Ischemic Stroke ในหอผู้ป่วย (%)', `< ${sc.deadIschPct}%`, c => c.deadIschPct, true, false, v => v < sc.deadIschPct],
     ['4.9', 'ผู้ป่วยเสียชีวิตที่ได้รับการดูแลระยะประคับประคอง (Z515) (ราย)', 'ติดตาม', c => c.palli, false, false, null],
     ['4.10', 'อัตรา Re-admit ด้วย Stroke เดิมใน 28 วัน (ราย)', '0 ราย', c => c.readm, false, false, v => v === 0],
     ['H', 'หมวดที่ 5: ผลลัพธ์ทางคลินิกและการดูแลต่อเนื่องเชื่อมโยงชุมชน (Outcomes & IMC/COC)'],
-    ['5.1', 'ความพิการลดลง/คงที่ (BI จำหน่าย - แรกรับ ≥ 0) (%)', '≥ 85%', c => c.biPct, true, false, v => v >= 85],
-    ['5.2', 'ความรุนแรงลดลง/คงที่ (NIHSS จำหน่าย - แรกรับ ≤ 0) (%)', '≥ 80%', c => c.nihPct, true, false, v => v >= 80],
-    ['5.3', 'ความทุพพลภาพลดลง/คงที่ (mRS จำหน่าย - แรกรับ ≤ 0) (%)', '≥ 80%', c => c.mrsPct, true, false, v => v >= 80],
+    ['5.1', 'ความพิการลดลง/คงที่ (BI จำหน่าย - แรกรับ ≥ 0) (%)', `≥ ${sc.biPct}%`, c => c.biPct, true, false, v => v >= sc.biPct],
+    ['5.2', 'ความรุนแรงลดลง/คงที่ (NIHSS จำหน่าย - แรกรับ ≤ 0) (%)', `≥ ${sc.nihPct}%`, c => c.nihPct, true, false, v => v >= sc.nihPct],
+    ['5.3', 'ความทุพพลภาพลดลง/คงที่ (mRS จำหน่าย - แรกรับ ≤ 0) (%)', `≥ ${sc.mrsPct}%`, c => c.mrsPct, true, false, v => v >= sc.mrsPct],
     ['5.4', 'จำนวนผู้ป่วยส่งเข้าสู่ระบบ Intermediate Care (IMC) (ราย)', 'ติดตาม', c => c.imc, false, false, null],
-    ['5.5', 'อัตราการส่งต่อเยี่ยมบ้าน (COC) (%)', '100%', c => c.cocPct, true, false, v => v >= 100],
-    ['5.6', 'อัตราได้รับการตอบกลับการเยี่ยมบ้านจาก รพ.สต./ชุมชน (%)', '≥ 80%', c => c.cocRepPct, true, false, v => v >= 80]
+    ['5.5', 'อัตราการส่งต่อเยี่ยมบ้าน (COC) (%)', `${sc.cocPct}%`, c => c.cocPct, true, false, v => v >= sc.cocPct],
+    ['5.6', 'อัตราได้รับการตอบกลับการเยี่ยมบ้านจาก รพ.สต./ชุมชน (%)', `≥ ${sc.cocRepPct}%`, c => c.cocRepPct, true, false, v => v >= sc.cocRepPct]
   ];
   const trs = ROWS.map(row => {
     if (row[0] === 'H') return `<tr style="background:rgba(37,99,235,.08)"><td colspan="17" class="l"><b>${mEsc(row[1])}</b></td></tr>`;
@@ -11073,6 +11082,8 @@ const kpiNurse = id => (state.nurses || []).find(n => n && n.id === id);
 const kpiNurseLbl = id => { const n = kpiNurse(id); return n ? (n.staffCode ? n.staffCode + ' · ' : '') + String(n.name || '').split(/\s+/).slice(0, 2).join(' ') : '–'; };
 /* .726: ⚙️ ตั้งค่าเกณฑ์ KPI (เก็บใน orgInfo.kpiCfg ของหน่วยงาน) */
 const KC_DEF = { bi: 16, brk: 16, br: [9, 12, 14, 18], acute: 7, heal: 14, every: 7, goal: 100, svy: ['2027-02-09', '2027-05-11', '2027-08-10', '2027-11-09'] };
+const KC_STROKE_DEF = { alos: 4, onsetH: 4.5, on45Pct: 40, rtpaPct: 10, dtn60Pct: 80, dtn45Pct: 50, dtnAvg: 45, labAvg: 30, bleedPct: 6, refAvg: 60, quitPct: 100, swalPct: 100, ptPct: 90, eduPct: 100, deadIschPct: 5, biPct: 85, nihPct: 80, mrsPct: 80, cocPct: 100, cocRepPct: 80 };
+const KC_STEMI_DEF = { goldH: 12, ekgPct: 80, dxPct: 80, deadPct: 10, dtnAvg: 30, dtbAvg: 90, cocPct: 100 };
 const KPI_LEGACY_PRESETS = new Set([
   'NEWS2 · สัญญาณเตือนภาวะทรุดลง', 'พลัดตกหกล้ม (Fall)', 'ภาวะสับสนเฉียบพลัน (Delirium)',
   'ความปวด (Pain)', 'หลอดเลือดดำอักเสบ (Phlebitis)', 'คาสายสวนปัสสาวะ (CAUTI)',
@@ -11088,6 +11099,8 @@ function KC() {
   return Object.assign({}, KC_DEF, c, {
     ind: c.ind && typeof c.ind === 'object' && !Array.isArray(c.ind) ? c.ind : {},
     dz,
+    stroke: Object.assign({}, KC_STROKE_DEF, c.stroke && typeof c.stroke === 'object' ? c.stroke : {}),
+    stemi: Object.assign({}, KC_STEMI_DEF, c.stemi && typeof c.stemi === 'object' ? c.stemi : {}),
     br: Array.isArray(c.br) && c.br.length === 4 ? c.br : KC_DEF.br,
     svy: Array.isArray(c.svy) && c.svy.length === 4 ? c.svy : KC_DEF.svy.slice()
   });
@@ -11539,11 +11552,18 @@ function kpiRegHTML() {
 function kpiResCls(x) { return x.ok === true ? 'ok' : x.ok === false ? 'bad' : ''; }
 /* .724: กราฟแท่ง ตัวชี้วัดเดือนนี้ เทียบเป้าหมาย (ข้อ 1–10 เป็น % · ข้อ 11 แสดงค่า) */
 const kpiShort = () => ({ home: 'แผลจากบ้าน', other: 'แผลจาก รพ.อื่น', unit: 'แผลจากหน่วยงานอื่น', newIn: 'เกิดแผลใหม่ในหอ', risk: 'Braden ≤ ' + KC().brk + ' ทั้งหมด', watched: 'Braden ≤ ' + KC().brk + ' ได้รับเฝ้าระวัง', endedNew: 'Braden ≤ ' + KC().brk + ' เกิดแผลใหม่', endedOk: 'Braden ≤ ' + KC().brk + ' ไม่เกิดแผลใหม่', severe: 'แผลใหม่ Stage 2 ขึ้นไป', prevent: 'ป้องกันครบตามแนวทาง' });
+function kpiResetLanding() {
+  kpiGv = 'all'; kpiSelPtId = null;
+  kpiView = kpiCanSee() ? 'dash' : (kpiMe() ? 'my' : 'dash');
+}
 function kpiDzBackBar() {
   if (kpiGv === 'all') return '';
-  return `<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;padding:7px 12px;border-radius:12px;background:var(--k-soft,#f1f5f9);border:1px solid var(--k-bd,#e2e8f0)">
-    <span style="font-size:.84rem;font-weight:700">📌 กำลังดูรายละเอียด: ${mEsc(kpiGrpNm(kpiGv))}</span>
-    <button type="button" class="kpi-b" style="padding:4px 12px;min-height:32px;font-size:.8rem" data-k="gv" data-v="all">‹ กลับไปทุกโรค / ภาวะ</button>
+  const sw = (kpiView === 'dash' || kpiView === 'sum')
+    ? `<div class="kdz-sw" role="tablist" aria-label="สลับมุมมองกราฟและตาราง"><button type="button" class="${kpiView === 'dash' ? 'on' : ''}" data-k="dz-mode" data-v="dash">📈 กราฟภาพรวม</button><button type="button" class="${kpiView === 'sum' ? 'on' : ''}" data-k="dz-mode" data-v="sum">📋 ตารางตัวชี้วัด</button></div>`
+    : '';
+  return `<div class="kdz-bar">
+    <span class="kdz-ttl">📌 กำลังดูรายละเอียด: ${mEsc(kpiGrpNm(kpiGv))}</span>
+    <div class="kdz-act">${sw}<button type="button" class="kpi-b" style="padding:5px 12px;min-height:32px;font-size:.8rem" data-k="gv" data-v="all">‹ กลับไปทุกโรค / ภาวะ</button></div>
   </div>`;
 }
 function kpiSumHTML() {   /* .746: หน้าหลักสรุปตัวชี้วัดแสดงเฉพาะการ์ด + กราฟ 3 โรค + Smart Correlation · เลือกดรอปดาวน์เพื่อดูตารางเอกสารรายโรค + ปุ่มกลับ */
@@ -11641,7 +11661,7 @@ function kpiDashDiseaseUI(o) {
     </div>${o.extraHtml || ''}</div>`;
 }
 function kpiDashStrokeHTML() {
-  const ym = kpiYm, N = kpiRng || 6, Y = kdYmN(ym, N);
+  const ym = kpiYm, N = kpiRng || 6, Y = kdYmN(ym, N), sc = KC().stroke;
   const H = Y.map(y => { const c = kpiStrokeCalcRange(kpiRange(y)), s = kpiGrpStat('_stroke', y); return { ym: y, c, s, b: c.n, l: s.pp }; });
   const c = H[N - 1].c, p = H[N - 2].c, s = H[N - 1].s, sp = H[N - 2].s;
   const comp = c.pneu + c.cauti + c.fall + c.pi2, compP = p.pneu + p.cauti + p.fall + p.pi2;
@@ -11652,10 +11672,10 @@ function kpiDashStrokeHTML() {
     kdCard('#8338ec', 'bed', 'คัดกรองกลืน 100%', c.swalPct == null ? 'N/A' : Math.round(c.swalPct), c.swalPct == null ? '' : '%', `กายภาพ ≤72ชม. ${c.ptPct == null ? 'N/A' : Math.round(c.ptPct) + '%'}`, kdDelta(c.swalPct, p.swalPct, false, '%'), H.map(x => x.c.swalPct || 0)),
     kdCard(comp ? '#ff006e' : '#2ec4b6', 'alert', 'ภาวะแทรกซ้อนในหอ', comp, 'ราย', `PNA ${c.pneu} · CAUTI ${c.cauti} · Fall ${c.fall}`, kdDelta(comp, compP, true), H.map(x => x.c.pneu + x.c.cauti + x.c.fall + x.c.pi2))
   ].join('');
-  const rings = kdRingG(c.swalPct, 'คัดกรองกลืน', `Stroke ${c.n} ราย`, 100) + kdRingG(c.ptPct, 'กายภาพ ≤ 72 ชม.', `Stroke ${c.n} ราย`, 90) + kdRingG(c.cocPct, 'ส่งต่อ COC', `ส่งต่อ ${c.cocSent} ราย`, 80);
+  const rings = kdRingG(c.swalPct, 'คัดกรองกลืน', `Stroke ${c.n} ราย`, sc.swalPct) + kdRingG(c.ptPct, 'กายภาพ ≤ 72 ชม.', `Stroke ${c.n} ราย`, sc.ptPct) + kdRingG(c.cocPct, 'ส่งต่อ COC', `ส่งต่อ ${c.cocSent} ราย`, sc.cocPct);
   const tiles = [
     ['#8338ec', 'shield', 'ได้รับยา rt-PA', c.rtpa, `ราย · DTN≤60น. ${c.dtn60Pct == null ? 'N/A' : Math.round(c.dtn60Pct) + '%'}`, ''],
-    ['#ff9f1c', 'bed', 'วันนอนเฉลี่ย (ALOS)', c.alos == null ? 'N/A' : Math.round(c.alos * 10) / 10, 'วัน · เป้า ≤ 4 วัน', c.alos != null && c.alos > 4 ? 'b' : 'g'],
+    ['#ff9f1c', 'bed', 'วันนอนเฉลี่ย (ALOS)', c.alos == null ? 'N/A' : Math.round(c.alos * 10) / 10, `วัน · เป้า ≤ ${sc.alos} วัน`, c.alos != null && c.alos > sc.alos ? 'b' : 'g'],
     ['#3a86ff', 'users', 'กำลังนอนในหอ', active.length, 'ราย · Stroke HA', '']
   ];
   const unspec = Math.max(0, c.n - c.isch - c.hem);
@@ -11665,11 +11685,10 @@ function kpiDashStrokeHTML() {
     const st = kpiStrk(r), d = Math.max(1, Math.round((today - Date.parse(r.admit_date)) / 864e5) + 1);
     return `<button type="button" class="kd-wr" data-k="daily" data-id="${mEsc(r.id)}"><span class="kd-bi"><small>NIH</small>${mEsc(st.nih0 ?? '–')}</span><span class="kd-wt"><b>${mEsc(r.pt_name || r.an)}</b><small>${mEsc(st.type || 'รอระบุประเภท')} · ${mEsc(kpiNurseLbl(r.nurse_id))}</small></span><span class="kd-wm">วันที่ ${d}</span></button>`;
   }).join('') : '<div class="kd-none">ไม่มีผู้ป่วย Stroke ที่กำลังนอนอยู่ในหอ</div>';
-  const extraHtml = `<div style="display:flex;justify-content:flex-end;margin-top:2px"><button type="button" class="kpi-b" data-k="view" data-v="sum">📋 ดูตารางเอกสารตัวชี้วัด Stroke HA (5 หมวด 34 ข้อ) ›</button></div>`;
-  return kpiDashDiseaseUI({ cards, rings, tiles, donutTitle: 'สัดส่วนประเภท Stroke', donutSub: 'จำแนกตามชนิดโรค', donutItems, trendBarLbl: 'ผู้ป่วย Stroke', trendLineLbl: 'ตัวชี้วัดผ่านเป้า (%)', trendSvg: kdTrendSVG(H, 560, 200), watchTitle: 'ผู้ป่วย Stroke ที่กำลังติดตาม', watchSub: `${active.length} ราย`, watchHtml: wl, extraHtml });
+  return kpiDashDiseaseUI({ cards, rings, tiles, donutTitle: 'สัดส่วนประเภท Stroke', donutSub: 'จำแนกตามชนิดโรค', donutItems, trendBarLbl: 'ผู้ป่วย Stroke', trendLineLbl: 'ตัวชี้วัดผ่านเป้า (%)', trendSvg: kdTrendSVG(H, 560, 200), watchTitle: 'ผู้ป่วย Stroke ที่กำลังติดตาม', watchSub: `${active.length} ราย`, watchHtml: wl });
 }
 function kpiDashStemiHTML() {
-  const ym = kpiYm, N = kpiRng || 6, Y = kdYmN(ym, N);
+  const ym = kpiYm, N = kpiRng || 6, Y = kdYmN(ym, N), smCfg = KC().stemi;
   const H = Y.map(y => { const c = kpiStemiCalcRange(kpiRange(y)), s = kpiGrpStat('_stemi', y); return { ym: y, c, s, b: c.n, l: s.pp }; });
   const c = H[N - 1].c, p = H[N - 2].c, s = H[N - 1].s, sp = H[N - 2].s;
   const ekgPct = kpiPct(c.ekg10, c.stemi), dx20Pct = kpiPct(c.dx20, c.stemi), cocPct = kpiPct(c.cocSn, c.stemi + c.nstemi);
@@ -11678,13 +11697,13 @@ function kpiDashStemiHTML() {
   const cards = [
     kdCard('#dc2626', 'users', 'ผู้ป่วย STEMI / ACS', c.n, 'ราย', `STEMI ${c.stemi} · NSTEMI ${c.nstemi} · UA ${c.ua}`, kdDelta(c.n, p.n), H.map(x => x.c.n)),
     kdCard(s.pp == null || s.pp >= 80 ? '#2ec4b6' : '#ff9f1c', 'shield', 'ผ่านเป้าตัวชี้วัด', s.pp == null ? 'N/A' : Math.round(s.pp), s.pp == null ? '' : '%', `${s.pass}/${s.judged} ข้อ · ไม่ผ่าน ${s.fail}`, kdDelta(s.pp, sp.pp, false, '%'), H.map(x => x.s.pp || 0)),
-    kdCard('#3a86ff', 'bed', 'EKG ≤ 10 นาที', ekgPct == null ? 'N/A' : Math.round(ekgPct), ekgPct == null ? '' : '%', `${c.ekg10}/${c.stemi} ราย · เป้า ≥ 80%`, kdDelta(ekgPct, ekgPctP, false, '%'), H.map(x => kpiPct(x.c.ekg10, x.c.stemi) || 0)),
-    kdCard(c.dead ? '#ff006e' : '#2ec4b6', 'alert', 'เสียชีวิตใน รพ.', c.dead, 'ราย', `อัตราเสียชีวิต ${c.deadPct == null ? 'N/A' : Math.round(c.deadPct) + '%'} · เป้า < 10%`, kdDelta(c.dead, p.dead, true), H.map(x => x.c.dead))
+    kdCard('#3a86ff', 'bed', 'EKG ≤ 10 นาที', ekgPct == null ? 'N/A' : Math.round(ekgPct), ekgPct == null ? '' : '%', `${c.ekg10}/${c.stemi} ราย · เป้า ≥ ${smCfg.ekgPct}%`, kdDelta(ekgPct, ekgPctP, false, '%'), H.map(x => kpiPct(x.c.ekg10, x.c.stemi) || 0)),
+    kdCard(c.dead ? '#ff006e' : '#2ec4b6', 'alert', 'เสียชีวิตใน รพ.', c.dead, 'ราย', `อัตราเสียชีวิต ${c.deadPct == null ? 'N/A' : Math.round(c.deadPct) + '%'} · เป้า < ${smCfg.deadPct}%`, kdDelta(c.dead, p.dead, true), H.map(x => x.c.dead))
   ].join('');
-  const rings = kdRingG(ekgPct, 'EKG ≤ 10 นาที', `${c.ekg10}/${c.stemi} STEMI`, 80) + kdRingG(dx20Pct, 'Door to Dx ≤ 20 น.', `${c.dx20}/${c.stemi} STEMI`, 80) + kdRingG(cocPct, 'ส่งต่อ COC', `${c.cocSn}/${c.stemi + c.nstemi} ราย`, 100);
+  const rings = kdRingG(ekgPct, 'EKG ≤ 10 นาที', `${c.ekg10}/${c.stemi} STEMI`, smCfg.ekgPct) + kdRingG(dx20Pct, 'Door to Dx ≤ 20 น.', `${c.dx20}/${c.stemi} STEMI`, smCfg.dxPct) + kdRingG(cocPct, 'ส่งต่อ COC', `${c.cocSn}/${c.stemi + c.nstemi} ราย`, smCfg.cocPct);
   const tiles = [
-    ['#ff9f1c', 'alert', 'DTN เฉลี่ย (ให้ยา SK)', c.dtnAvg == null ? 'N/A' : Math.round(c.dtnAvg), 'นาที · เป้า ≤ 30 น.', c.dtnAvg != null && c.dtnAvg > 30 ? 'b' : 'g'],
-    ['#8338ec', 'bed', 'DTB เฉลี่ย (Primary PCI)', c.dtbAvg == null ? 'N/A' : Math.round(c.dtbAvg), 'นาที · เป้า ≤ 90 น.', c.dtbAvg != null && c.dtbAvg > 90 ? 'b' : 'g'],
+    ['#ff9f1c', 'alert', 'DTN เฉลี่ย (ให้ยา SK)', c.dtnAvg == null ? 'N/A' : Math.round(c.dtnAvg), `นาที · เป้า ≤ ${smCfg.dtnAvg} น.`, c.dtnAvg != null && c.dtnAvg > smCfg.dtnAvg ? 'b' : 'g'],
+    ['#8338ec', 'bed', 'DTB เฉลี่ย (Primary PCI)', c.dtbAvg == null ? 'N/A' : Math.round(c.dtbAvg), `นาที · เป้า ≤ ${smCfg.dtbAvg} น.`, c.dtbAvg != null && c.dtbAvg > smCfg.dtbAvg ? 'b' : 'g'],
     ['#3a86ff', 'users', 'กำลังนอนในหอ', active.length, 'ราย · STEMI / ACS', '']
   ];
   const unspec = Math.max(0, c.n - c.stemi - c.nstemi - c.ua);
@@ -11694,8 +11713,7 @@ function kpiDashStemiHTML() {
     const sm = kpiStm(r), d = Math.max(1, Math.round((today - Date.parse(r.admit_date)) / 864e5) + 1);
     return `<button type="button" class="kd-wr" data-k="daily" data-id="${mEsc(r.id)}"><span class="kd-bi ${sm.grp === 'STEMI' ? 'b' : ''}"><small>ACS</small>${mEsc(sm.grp ? sm.grp.slice(0, 4) : '–')}</span><span class="kd-wt"><b>${mEsc(r.pt_name || r.an)}</b><small>${mEsc(sm.grp || 'รอระบุกลุ่มโรค')} · ${mEsc(kpiNurseLbl(r.nurse_id))}</small></span><span class="kd-wm">วันที่ ${d}</span></button>`;
   }).join('') : '<div class="kd-none">ไม่มีผู้ป่วย STEMI / ACS ที่กำลังนอนอยู่ในหอ</div>';
-  const extraHtml = `<div style="display:flex;justify-content:flex-end;margin-top:2px"><button type="button" class="kpi-b" data-k="view" data-v="sum">📋 ดูตารางเอกสาร Service Plan STEMI (17 ข้อ) ›</button></div>`;
-  return kpiDashDiseaseUI({ cards, rings, tiles, donutTitle: 'สัดส่วนกลุ่มโรค ACS', donutSub: 'STEMI · NSTEMI · UA', donutItems, trendBarLbl: 'ผู้ป่วย ACS', trendLineLbl: 'ตัวชี้วัดผ่านเป้า (%)', trendSvg: kdTrendSVG(H, 560, 200), watchTitle: 'ผู้ป่วย STEMI / ACS ที่กำลังติดตาม', watchSub: `${active.length} ราย`, watchHtml: wl, extraHtml });
+  return kpiDashDiseaseUI({ cards, rings, tiles, donutTitle: 'สัดส่วนกลุ่มโรค ACS', donutSub: 'STEMI · NSTEMI · UA', donutItems, trendBarLbl: 'ผู้ป่วย ACS', trendLineLbl: 'ตัวชี้วัดผ่านเป้า (%)', trendSvg: kdTrendSVG(H, 560, 200), watchTitle: 'ผู้ป่วย STEMI / ACS ที่กำลังติดตาม', watchSub: `${active.length} ราย`, watchHtml: wl });
 }
 function kpiDashHTML() {   /* .749: แดชบอร์ดกราฟมาตรฐานเดียวกันทุกโรค (PI · Stroke · STEMI · โรคที่เพิ่มใหม่ในอนาคต) */
   const bar = kpiTopBentoHTML() + kpiDzBackBar();
@@ -12055,12 +12073,12 @@ function kpiXmenuToggle(btn) {
 /* ---------- เหตุการณ์ ---------- */
 function kpiOnClick(e) {
   const el = e.target.closest('[data-k]'); if (!el) return; const k = el.dataset.k;
-  if (k === 'view') { kpiView = el.dataset.v; renderKpi(); }
+  if (k === 'view') { kpiView = el.dataset.v; kpiGv = 'all'; kpiSelPtId = null; renderKpi(); try { window.scrollTo(0, 0); } catch (x) {} }
+  else if (k === 'dz-mode') { kpiView = el.dataset.v; renderKpi(); try { window.scrollTo(0, 0); } catch (x) {} }
   else if (k === 'stg') { kpiStG = el.dataset.v; renderKpi(); }
   else if (k === 'rm') { const b = kpiRegM(), t = b.yBE * 12 + (b.m - 1) + (+el.dataset.v), lo0 = (kpiYm.yBE - 1) * 12; kpiRegYm = { yBE: Math.floor(t / 12), m: t % 12 + 1 }; renderKpi(kpiRegYm.yBE * 12 + kpiRegYm.m - 1 < lo0); }   /* .726: ถอยเกินช่วงที่โหลด → โหลดเพิ่ม */
   else if (k === 'rdz') { kpiRegDz = el.dataset.v; renderKpi(); }
   else if (k === 'gv') { kpiGv = el.dataset.v; kpiUiSet('gv', kpiGv); renderKpi(); try { window.scrollTo(0, 0); } catch (x) {} }
-  else if (k.startsWith('ci-')) kpiCiAct(k, el);
   else if (k === 'rall') { kpiRegAll = !kpiRegAll; renderKpi(kpiRegAll); }
   else if (k === 'xmenu') kpiXmenuToggle(el);
   else if (k === 'daily') kpiDailyDlg((kpiRows || []).find(r => r.id === el.dataset.id));
@@ -12104,8 +12122,7 @@ function kpiOnInput(e) {
   if (el.dataset.k === 'pd-to' && e.type === 'change') { kpiPeriod.to = el.value; renderKpi(); }   /* .729: ดรอปดาวโรค */
   if (el.dataset.k === 'rdzs' && e.type === 'change') { kpiRegDz = el.value; renderKpi(); }
   if (el.dataset.k === 'tm-nurse' && e.type === 'change') { kpiTeamNurse = el.value; renderKpi(); }
-  if ((el.dataset.cf || el.dataset.cfz) && (e.type === 'input' || (e.type === 'change' && el.tagName === 'SELECT'))) kpiCfgInput(el);
-  if (el.dataset.ci && ((e.type === 'input' && el.tagName !== 'SELECT') || (e.type === 'change' && el.tagName === 'SELECT'))) kpiCiInput(el);   /* .729 */   /* .728 */
+  if ((el.dataset.cf || el.dataset.cfs || el.dataset.cfm || el.dataset.cfz) && (e.type === 'input' || (e.type === 'change' && el.tagName === 'SELECT'))) kpiCfgInput(el);
 }
 
 /* ---------- .728: โรค / ภาวะที่ประเมินรายวัน (แม่แบบตั้งโดยหัวหน้า) ---------- */
@@ -12203,20 +12220,20 @@ const kpiValTx = x => x.pct ? kpiPctTx(x.val) : x.val == null ? 'N/A' : String(x
 function kpiIndEval(g, ym) { const z = g === 'pi' ? null : kpiDzOf(g); if (g !== 'pi' && !z) return []; const c = kpiGrpCalc(g, ym), cnt = kpiCntL(g, z); return kpiIndOf(g).map(d => kpiIndRow(d, c, cnt)); }
 function kpiGrpStat(g, ym) {
   if (g === '_stroke') {
-    const c = kpiStrokeCalcRange(kpiRange(ym));
+    const c = kpiStrokeCalcRange(kpiRange(ym)), sc = KC().stroke;
     const spec = [
-      ['1.7', 'ALOS (วัน)', '≤ 4 วัน', c.alos, false, v => v <= 4],
-      ['2.1', 'มาถึง ≤ 4.5 ชม.', '≥ 40%', c.on45Pct, true, v => v >= 40],
-      ['2.3', 'ได้รับยา rt-PA', '≥ 10%', c.rtpaPct, true, v => v >= 10],
-      ['2.4', 'DTN ≤ 60 นาที', '≥ 80%', c.dtn60Pct, true, v => v >= 80],
-      ['4.1', 'คัดกรองกลืน 100%', '100%', c.swalPct, true, v => v >= 100],
-      ['4.2', 'กายภาพ ≤ 72 ชม.', '≥ 90%', c.ptPct, true, v => v >= 90],
-      ['4.3', 'สุขศึกษา Stroke', '100%', c.eduPct, true, v => v >= 100],
+      ['1.7', 'ALOS (วัน)', `≤ ${sc.alos} วัน`, c.alos, false, v => v <= sc.alos],
+      ['2.1', `มาถึง ≤ ${sc.onsetH} ชม.`, `≥ ${sc.on45Pct}%`, c.on45Pct, true, v => v >= sc.on45Pct],
+      ['2.3', 'ได้รับยา rt-PA', `≥ ${sc.rtpaPct}%`, c.rtpaPct, true, v => v >= sc.rtpaPct],
+      ['2.4', 'DTN ≤ 60 นาที', `≥ ${sc.dtn60Pct}%`, c.dtn60Pct, true, v => v >= sc.dtn60Pct],
+      ['4.1', 'คัดกรองกลืน', `${sc.swalPct}%`, c.swalPct, true, v => v >= sc.swalPct],
+      ['4.2', 'กายภาพ ≤ 72 ชม.', `≥ ${sc.ptPct}%`, c.ptPct, true, v => v >= sc.ptPct],
+      ['4.3', 'สุขศึกษา Stroke', `${sc.eduPct}%`, c.eduPct, true, v => v >= sc.eduPct],
       ['4.4', 'Pneumonia ใน Ward', '0 ราย', c.pneu, false, v => v === 0],
       ['4.5', 'CAUTI ใน Ward', '0 ราย', c.cauti, false, v => v === 0],
       ['4.7', 'พลัดตกหกล้ม (Fall)', '0 ราย', c.fall, false, v => v === 0],
-      ['5.1', 'BI ดีขึ้น/คงที่', '≥ 85%', c.biPct, true, v => v >= 85],
-      ['5.4', 'ส่งต่อ COC', '≥ 80%', c.cocPct, true, v => v >= 80]
+      ['5.1', 'BI ดีขึ้น/คงที่', `≥ ${sc.biPct}%`, c.biPct, true, v => v >= sc.biPct],
+      ['5.5', 'ส่งต่อ COC', `≥ ${sc.cocPct}%`, c.cocPct, true, v => v >= sc.cocPct]
     ];
     const rows = spec.map(([no, t, goal, val, isPct, passFn]) => ({
       k: 'st_' + no, t, u: isPct ? '%' : '', v: val == null ? 0 : val, d: null,
@@ -12228,15 +12245,15 @@ function kpiGrpStat(g, ym) {
     return { g, c, rows, ord, pass, judged: J.length, fail: J.length - pass, pp: kpiPct(pass, J.length), cmp: null, n: c.n };
   }
   if (g === '_stemi') {
-    const c = kpiStemiCalcRange(kpiRange(ym));
+    const c = kpiStemiCalcRange(kpiRange(ym)), smCfg = KC().stemi;
     const ekgPct = kpiPct(c.ekg10, c.stemi), dxPct = kpiPct(c.dx20, c.stemi), cocPct = kpiPct(c.cocSn, c.stemi + c.nstemi);
     const spec = [
-      ['3', 'EKG ≤ 10 นาที', '≥ 80%', ekgPct, true, v => v >= 80],
-      ['4', 'Door to Dx ≤ 20 นาที', '≥ 80%', dxPct, true, v => v >= 80],
-      ['6', 'อัตราเสียชีวิตใน รพ.', '< 10%', c.deadPct, true, v => v < 10],
-      ['8', 'DTN เฉลี่ย (นาที)', '≤ 30 นาที', c.dtnAvg, false, v => v <= 30],
-      ['10', 'DTB เฉลี่ย (นาที)', '≤ 90 นาที', c.dtbAvg, false, v => v <= 90],
-      ['14', 'ส่งต่อ COC (STEMI/NSTEMI)', '100%', cocPct, true, v => v >= 100]
+      ['3', 'EKG ≤ 10 นาที', `≥ ${smCfg.ekgPct}%`, ekgPct, true, v => v >= smCfg.ekgPct],
+      ['4', 'Door to Dx ≤ 20 นาที', `≥ ${smCfg.dxPct}%`, dxPct, true, v => v >= smCfg.dxPct],
+      ['6', 'อัตราเสียชีวิตใน รพ.', `< ${smCfg.deadPct}%`, c.deadPct, true, v => v < smCfg.deadPct],
+      ['8', 'DTN เฉลี่ย (นาที)', `≤ ${smCfg.dtnAvg} นาที`, c.dtnAvg, false, v => v <= smCfg.dtnAvg],
+      ['10', 'DTB เฉลี่ย (นาที)', `≤ ${smCfg.dtbAvg} นาที`, c.dtbAvg, false, v => v <= smCfg.dtbAvg],
+      ['14', 'ส่งต่อ COC (STEMI/NSTEMI)', `${smCfg.cocPct}%`, cocPct, true, v => v >= smCfg.cocPct]
     ];
     const rows = spec.map(([no, t, goal, val, isPct, passFn]) => ({
       k: 'sm_' + no, t, u: isPct ? '%' : '', v: val == null ? 0 : val, d: null,
@@ -12685,19 +12702,50 @@ let kpiCfgDraft = null, kpiCfgDirty = false;
 const kpiCfgD = () => { if (!kpiCfgDraft) { kpiCfgDraft = JSON.parse(JSON.stringify(KC())); kpiCfgDirty = false; Object.values(kpiCfgDraft.ind || {}).forEach(L => Array.isArray(L) && L.forEach(x => { if (x && typeof x.t === 'string') x.t = x.t.replace(/BI < \{BI\}/g, 'Braden ≤ {RK}'); })); } return kpiCfgDraft; };
 function kpiCfgHTML() {
   if (!kpiCanSee()) return '<div class="kpi-empty">เฉพาะหัวหน้า / แอดมิน</div>';
-  const c = kpiCfgD(), n = (k, v, mn, mx) => `<input class="kc-n" data-cf="${k}" type="number" inputmode="numeric" min="${mn}" max="${mx}" value="${v}">`;
+  const c = kpiCfgD();
+  const n = (k, v, mn, mx, ds = 'cf', step = '1') => `<input class="kc-n" data-${ds}="${k}" type="number" inputmode="decimal" step="${step}" min="${mn}" max="${mx}" value="${v}">`;
   const card = (ic, col, t, body, wide) => `<section class="kc-c${wide ? ' wide' : ''}" style="--kc:${col}"><header><span class="kc-ic">${ic}</span><b>${t}</b></header>${body}</section>`;
   const lo = i => i ? c.br[i - 1] + 1 : 6;
-  const crit = `<div class="kc kc-page">
+  const piCrit = `<div class="kc kc-page">
     ${card('🛏️', '#8338ec', 'กลุ่มเสี่ยง · Braden (HAPI)', `<div class="kc-row">ผู้ป่วย Braden ไม่เกิน ${n('brk', c.brk, 6, 23)} คะแนน = <b class="kc-tag" style="--t:#8338ec">กลุ่มเสี่ยง</b></div><div class="kc-sub">Braden 6–23</div>`)}
     ${card('🔎', '#0891b2', 'วันสำรวจ HAPI · รายไตรมาส', `<div class="kc-sv">${c.svy.map((d, i) => `<label>ไตรมาส ${i + 1}<input type="date" data-cfd="${i}" value="${mEsc(d || '')}"></label>`).join('')}</div>`)}
-    ${card('🛡️', '#2ec4b6', 'เป้าหมาย · เฝ้าระวัง และ ป้องกัน', `<div class="kc-row">ผ่านเกณฑ์เมื่อได้ไม่น้อยกว่า ${n('goal', c.goal, 50, 100)} % <span class="kc-sub in">ค่าเริ่มต้นของเป้าหมาย "ผล ≥" ในสูตรตัวชี้วัด</span></div>`)}
+    ${card('🛡️', '#2ec4b6', 'เป้าหมาย · เฝ้าระวัง และ ป้องกัน', `<div class="kc-row">ผ่านเกณฑ์เมื่อได้ไม่น้อยกว่า ${n('goal', c.goal, 50, 100)} % <span class="kc-sub in">ใช้เป็นเกณฑ์ผ่านของเฝ้าระวังและป้องกัน</span></div>`)}
     ${card('🛏️', '#ff9f1c', 'ระดับความเสี่ยง · Braden', `<div class="kc-br">${KPI_BRL.map((l, i) => `<div class="kc-bl ${l[1]}"><span class="kc-dot"></span><b>${l[0]}</b><span class="kc-rg">${i < 4 ? `<em>${lo(i)}</em> – ${n('br' + i, c.br[i], 6, 22)}` : `<em>${lo(4)}</em> – 23`}</span></div>`).join('')}</div><div class="kc-sub">Braden 6–23 · คะแนนน้อย = เสี่ยงมาก</div>`)}
     ${card('🩹', '#ff006e', 'แผลใหม่ในหอ · ระยะการจัดการ', `<div class="kc-tl">
         <div class="kc-st bad"><b>เร่งด่วน</b><span>วันที่ 1 – ${n('acute', c.acute, 1, 30)}</span></div><i class="kc-ar">›</i>
         <div class="kc-st wait"><b>ติดตามการหาย</b><span>วันที่ <em>${c.acute + 1}</em> – ${n('heal', c.heal, 2, 90)}</span></div><i class="kc-ar">›</i>
         <div class="kc-st ok"><b>เฝ้าระวัง / ทบทวนแผน</b><span>ตั้งแต่วันที่ <em>${c.heal + 1}</em></span></div></div>
       <div class="kc-row">ประเมินแผลซ้ำทุก ${n('every', c.every, 1, 30)} วัน</div>`)}
+  </div>`;
+  const sc = c.stroke || KC_STROKE_DEF;
+  const strokeCrit = `<div class="kc kc-page">
+    ${card('⚡', '#2563eb', 'เวลาเข้าถึง & Fast-track (หมวด 2)', `<div class="kc-f">
+      <div class="kc-row">มาถึง รพ. ภายใน ${n('onsetH', sc.onsetH, 1, 24, 'cfs', '0.5')} ชม. เป้าหมาย ≥ ${n('on45Pct', sc.on45Pct, 0, 100, 'cfs')} %</div>
+      <div class="kc-row">ได้รับยา rt-PA ≥ ${n('rtpaPct', sc.rtpaPct, 0, 100, 'cfs')} % · DTN ≤ 60 น. ≥ ${n('dtn60Pct', sc.dtn60Pct, 0, 100, 'cfs')} % · DTN ≤ 45 น. ≥ ${n('dtn45Pct', sc.dtn45Pct, 0, 100, 'cfs')} %</div>
+      <div class="kc-row">DTN เฉลี่ย ≤ ${n('dtnAvg', sc.dtnAvg, 1, 180, 'cfs')} น. · Door to Lab ≤ ${n('labAvg', sc.labAvg, 1, 120, 'cfs')} น. · Door to Refer ≤ ${n('refAvg', sc.refAvg, 1, 240, 'cfs')} น.</div>
+    </div>`)}
+    ${card('🛡️', '#0891b2', 'ความปลอดภัย & การพยาบาล (SIMPLE)', `<div class="kc-f">
+      <div class="kc-row">คัดกรองกลืน ≥ ${n('swalPct', sc.swalPct, 0, 100, 'cfs')} % · กายภาพ ≤ 72 ชม. ≥ ${n('ptPct', sc.ptPct, 0, 100, 'cfs')} %</div>
+      <div class="kc-row">สุขศึกษา Stroke ≥ ${n('eduPct', sc.eduPct, 0, 100, 'cfs')} % · ส่งต่อเลิกบุหรี่ ≥ ${n('quitPct', sc.quitPct, 0, 100, 'cfs')} %</div>
+      <div class="kc-row">Bleeding หลัง rt-PA ≤ ${n('bleedPct', sc.bleedPct, 0, 100, 'cfs')} % · อัตราตาย Ischemic &lt; ${n('deadIschPct', sc.deadIschPct, 1, 100, 'cfs')} %</div>
+    </div>`)}
+    ${card('🏥', '#16a34a', 'ประสิทธิภาพเตียง & ผลลัพธ์ (IMC/COC)', `<div class="kc-f">
+      <div class="kc-row">วันนอนเฉลี่ย (ALOS) ≤ ${n('alos', sc.alos, 1, 60, 'cfs', '0.5')} วัน</div>
+      <div class="kc-row">BI ดีขึ้น/คงที่ ≥ ${n('biPct', sc.biPct, 0, 100, 'cfs')} % · NIHSS ดีขึ้น/คงที่ ≥ ${n('nihPct', sc.nihPct, 0, 100, 'cfs')} % · mRS ดีขึ้น/คงที่ ≥ ${n('mrsPct', sc.mrsPct, 0, 100, 'cfs')} %</div>
+      <div class="kc-row">ส่งต่อเยี่ยมบ้าน (COC) ≥ ${n('cocPct', sc.cocPct, 0, 100, 'cfs')} % · ตอบกลับเยี่ยมบ้าน ≥ ${n('cocRepPct', sc.cocRepPct, 0, 100, 'cfs')} %</div>
+    </div>`)}
+  </div>`;
+  const sm = c.stemi || KC_STEMI_DEF;
+  const stemiCrit = `<div class="kc kc-page">
+    ${card('⚡', '#dc2626', 'Fast-track & การเปิดหลอดเลือด', `<div class="kc-f">
+      <div class="kc-row">Golden period ≤ ${n('goldH', sm.goldH, 1, 48, 'cfm')} ชม. · EKG ≤ 10 นาที ≥ ${n('ekgPct', sm.ekgPct, 0, 100, 'cfm')} %</div>
+      <div class="kc-row">Door to Dx ≤ 20 นาที ≥ ${n('dxPct', sm.dxPct, 0, 100, 'cfm')} %</div>
+      <div class="kc-row">DTN เฉลี่ย (SK) ≤ ${n('dtnAvg', sm.dtnAvg, 1, 180, 'cfm')} นาที · DTB เฉลี่ย (PCI) ≤ ${n('dtbAvg', sm.dtbAvg, 1, 240, 'cfm')} นาที</div>
+    </div>`)}
+    ${card('❤️', '#ea580c', 'ผลลัพธ์ & การดูแลต่อเนื่อง (COC)', `<div class="kc-f">
+      <div class="kc-row">อัตราเสียชีวิตใน รพ. &lt; ${n('deadPct', sm.deadPct, 1, 100, 'cfm')} %</div>
+      <div class="kc-row">ส่งต่อ COC (STEMI/NSTEMI) ≥ ${n('cocPct', sm.cocPct, 0, 100, 'cfm')} %</div>
+    </div>`)}
   </div>`;
   const tsel = (zi, ii, v) => `<select data-cfz="type" data-z="${zi}" data-i="${ii}">${KPI_DZ_T.map(([k, t]) => `<option value="${k}"${v === k ? ' selected' : ''}>${t}</option>`).join('')}</select>`;
   const extra = (zi, ii, it) => it.type === 'num' ? `<input data-cfz="unit" data-z="${zi}" data-i="${ii}" value="${mEsc(it.unit || '')}" placeholder="หน่วย">`
@@ -12716,18 +12764,19 @@ function kpiCfgHTML() {
       <button type="button" class="kz-add" data-k="cf-iadd" data-z="${zi}">＋ เพิ่มหัวข้อ</button></section>`).join('');
   const names = new Set(c.dz.map(z => z.name.trim().toLowerCase())), pre = KPI_DZ_PRESET.filter(p => !names.has(p.name.toLowerCase()));
   return `<div class="kc-wrap">
-    <h3 class="kc-h">เกณฑ์ตัวชี้วัดแผลกดทับ<button type="button" class="kpi-b" data-k="cf-reset">↺ ค่าเริ่มต้น</button></h3>${crit}
-    <h3 class="kc-h">โรคเพิ่มเติมจากเอกสารใหม่<small>${c.dz.length} รายการ (นอกจาก 3 โรคหลัก HAPI · Stroke HA · STEMI/ACS)</small></h3>
-    <div class="kz-list">${dz || '<div class="kpi-empty">ยังไม่มีโรคเพิ่มเติม · ใช้เฉพาะ 3 โรคหลักตามเอกสารส่วนกลาง</div>'}</div>
-    <div class="kz-foot">${pre.length ? `<button type="button" class="kpi-b pri" data-k="cf-lib">📚 เลือกจากคลังอาการ / โรค<span class="kz-cnt">${pre.length}</span></button>` : ''}<button type="button" class="kpi-b" data-k="cf-zadd">＋ เพิ่มโรคจากเอกสารใหม่</button></div>
-    ${kpiCiHTML(c)}
-    <div class="kc-save"><span class="kpi-err" id="kcErr"></span>${kpiCfgDirty ? '<small>มีการแก้ไขที่ยังไม่บันทึก</small>' : ''}<button type="button" class="kpi-b" data-k="cfgback">ยกเลิก</button><button type="button" class="kpi-b pri" data-k="cf-save">💾 บันทึก</button></div>
+    <section class="kc-dzblk" style="--kdz:#ff006e"><div class="kc-dzhead"><span>🩹 แผลกดทับ (HAPI)</span><small>ค่าเริ่มต้นตามเอกสาร HAPI</small><button type="button" class="kpi-b" data-k="cf-reset-pi">↺ ค่าเริ่มต้น</button></div>${piCrit}</section>
+    <section class="kc-dzblk" style="--kdz:#2563eb"><div class="kc-dzhead"><span>🧠 Stroke HA</span><small>ค่าเริ่มต้นตามไฟล์ MED ช.xlsx (5 หมวด 34 ข้อ)</small><button type="button" class="kpi-b" data-k="cf-reset-stroke">↺ ค่าเริ่มต้น</button></div>${strokeCrit}</section>
+    <section class="kc-dzblk" style="--kdz:#dc2626"><div class="kc-dzhead"><span>❤️ STEMI / ACS</span><small>ค่าเริ่มต้นตามเอกสาร Service Plan STEMI (17 ข้อ)</small><button type="button" class="kpi-b" data-k="cf-reset-stemi">↺ ค่าเริ่มต้น</button></div>${stemiCrit}</section>
+    <section class="kc-dzblk" style="--kdz:#7c3aed"><div class="kc-dzhead"><span>➕ โรคเพิ่มเติมจากเอกสารใหม่</span><small>${c.dz.length} รายการ (นอกจาก 3 โรคหลัก)</small>${pre.length ? `<button type="button" class="kpi-b pri" data-k="cf-lib">📚 คลังโรค<span class="kz-cnt">${pre.length}</span></button>` : ''}<button type="button" class="kpi-b" data-k="cf-zadd">＋ เพิ่มโรคจากเอกสารใหม่</button></div>
+      <div class="kz-list">${dz || '<div class="kpi-empty">ยังไม่มีโรคเพิ่มเติม · ใช้เฉพาะ 3 โรคหลักตามเอกสารส่วนกลาง</div>'}</div></section>
   </div>`;
 }
 function kpiCfgInput(el) {   // แก้ค่าใน draft (ไม่วาดใหม่ ยกเว้นเปลี่ยนชนิด/ช่วงที่ต้องคำนวณ)
   const c = kpiCfgD(); kpiCfgDirty = true;
   if (el.dataset.cfd != null) { c.svy[+el.dataset.cfd] = el.value || ''; return; }
   if (el.dataset.cf) { const k = el.dataset.cf, v = parseInt(el.value, 10); if (/^br\d$/.test(k)) c.br[+k[2]] = v; else c[k] = v; if (/^br|acute|heal/.test(k)) kpiCfgRedrawSoon(); return; }
+  if (el.dataset.cfs) { c.stroke = c.stroke || Object.assign({}, KC_STROKE_DEF); c.stroke[el.dataset.cfs] = el.value === '' ? NaN : parseFloat(el.value); return; }
+  if (el.dataset.cfm) { c.stemi = c.stemi || Object.assign({}, KC_STEMI_DEF); c.stemi[el.dataset.cfm] = el.value === '' ? NaN : parseFloat(el.value); return; }
   const z = c.dz[+el.dataset.z], it = el.dataset.i != null ? z && z.items[+el.dataset.i] : null, f = el.dataset.cfz; if (!z) return;
   if (f === 'name') z.name = el.value;
   else if (f === 'code') z.code = el.value.trim();
@@ -12746,7 +12795,9 @@ function kpiCfgRedrawSoon() { clearTimeout(kpiCfgT); kpiCfgT = setTimeout(() => 
 async function kpiCfgAct(k, el) {
   const c = kpiCfgD(), zi = +el.dataset.z, ii = +el.dataset.i;
   if (k === 'cf-save') return kpiCfgSave();
-  if (k === 'cf-reset') { Object.assign(c, JSON.parse(JSON.stringify(Object.assign({}, KC_DEF))), { dz: c.dz, ind: c.ind }); }
+  if (k === 'cf-reset' || k === 'cf-reset-pi') { Object.assign(c, JSON.parse(JSON.stringify(KC_DEF))); }
+  else if (k === 'cf-reset-stroke') { c.stroke = Object.assign({}, KC_STROKE_DEF); }
+  else if (k === 'cf-reset-stemi') { c.stemi = Object.assign({}, KC_STEMI_DEF); }
   else if (k === 'cf-zadd') c.dz.push({ id: kpiUid('z'), name: '', items: [{ id: kpiUid('i'), label: '', type: 'yn', unit: '', opts: [], max: 0 }] });
   else if (k === 'cf-lib') return kpiLibDlg();
   else if (k === 'cf-pre') { const p = KPI_DZ_PRESET.find(x => x.name === el.dataset.v); if (p) c.dz.push({ id: kpiUid('z'), name: p.name, code: KPI_DZ_CODE[p.name] || '', items: p.items.map(i => Object.assign({ id: kpiUid('i') }, JSON.parse(JSON.stringify(i)))) }); }
@@ -12755,62 +12806,6 @@ async function kpiCfgAct(k, el) {
   else if (k === 'cf-iadd') c.dz[zi].items.push({ id: kpiUid('i'), label: '', type: 'num', unit: '', opts: [], max: 0 });
   else if (k === 'cf-idel') c.dz[zi].items.splice(ii, 1);
   kpiCfgDirty = true; renderKpi();
-}
-/* .729: ตารางสูตรตัวชี้วัด (ย้ายจากหน้าสรุปรายเดือน) · เลือกตัวตั้ง / ตัวหาร / ตัวคูณ / เป้าหมาย */
-let kpiCfgG = 'pi';
-function kpiCiEnsure(c, g) { c.ind = c.ind && typeof c.ind === 'object' && !Array.isArray(c.ind) ? c.ind : {}; if (!Array.isArray(c.ind[g])) c.ind[g] = JSON.parse(JSON.stringify(kpiIndOf(g, c))); return c.ind[g]; }
-function kpiCiHTML(c) {
-  if (kpiCfgG !== 'pi' && !c.dz.some(z => z.id === kpiCfgG)) kpiCfgG = 'pi';
-  const g = kpiCfgG, z = g === 'pi' ? null : c.dz.find(x => x.id === g), L = kpiIndOf(g, c), cnt = kpiCntL(g, z), bi = c.bi;
-  const nm = t => String(t || '').replace(/\{BI\}/g, bi), ccnt = cnt.map(([k, t]) => [k, nm(t)]);
-  const calc = (() => { try { return g === 'pi' ? kpiCalc(kpiYm) : z ? kpiDzCalc(kpiYm, z) : {}; } catch (e) { return {}; } })();
-  const sel = (i, f, v, opts) => `<select data-ci="${f}" data-n="${i}">${opts.map(([k, t]) => `<option value="${mEsc(k)}"${String(v ?? '') === String(k) ? ' selected' : ''}>${mEsc(t)}</option>`).join('')}</select>`;
-  const chip = (id, t) => `<button type="button" class="kpi-dzc${g === id ? ' on' : ''}" data-k="ci-g" data-v="${mEsc(id)}" style="--kc:${id === 'pi' ? '#ff006e' : KD_PAL[Math.max(0, c.dz.findIndex(x => x.id === id)) % KD_PAL.length]}">${t}</button>`;
-  const row = (d, i) => { const gg = d.g || { op: 'info' }, gop = gg.op === 'info' ? 'info' : gg.op + ':' + (gg.on || 'p'), gx = gg.x === 'G' ? c.goal : gg.x;
-    const r = (() => { try { return kpiIndRow(d, calc, cnt); } catch (e) { return null; } })();
-    return `<div class="ci-r"><span class="ci-no"><b>${i + 1}</b><span><button type="button" data-k="ci-up" data-n="${i}" title="เลื่อนขึ้น"${i ? '' : ' disabled'}>▲</button><button type="button" data-k="ci-dn" data-n="${i}" title="เลื่อนลง"${i < L.length - 1 ? '' : ' disabled'}>▼</button></span></span>
-      <span class="ci-t"><input data-ci="t" data-n="${i}" value="${mEsc(d.t)}" placeholder="ชื่อตัวชี้วัด"><input class="ci-u" data-ci="u" data-n="${i}" value="${mEsc(d.u || '')}" placeholder="หน่วย"></span>
-      <span class="ci-f"><label><small>ตัวตั้ง</small>${sel(i, 'num', d.num, ccnt)}</label><em>÷</em><label><small>ตัวหาร</small>${sel(i, 'den', d.den || '', [['', '— ไม่มี (นับจำนวน)'], ...ccnt])}</label><em>×</em><label class="ci-m"><small>ตัวคูณ</small>${sel(i, 'mul', d.mul || 1, [[100, '100 (ร้อยละ)'], [1000, '1,000'], [1, '1']])}</label></span>
-      <span class="ci-g"><label><small>เป้าหมาย</small>${sel(i, 'gop', gop, [['info', 'เก็บข้อมูล'], ['ge:p', 'ผล ≥'], ['le:p', 'ผล ≤'], ['le:v', 'ตัวตั้ง ≤ (ราย)'], ['ge:v', 'ตัวตั้ง ≥ (ราย)']])}</label>${gop === 'info' ? `<input data-ci="gtx" data-n="${i}" value="${mEsc(gg.tx || '')}" placeholder="เก็บข้อมูล">` : `<input data-ci="gx" data-n="${i}" type="number" step="any" inputmode="decimal" value="${mEsc(gx ?? '')}" placeholder="ค่า">`}</span>
-      <span class="ci-p" title="ผลเดือน ${mEsc(kpiMonthLbl(kpiYm))}">${r ? `<small>${mEsc(r.f)}</small><b class="${r.ok === true ? 'ok' : r.ok === false ? 'bad' : ''}">${kpiValTx(r)}</b>` : '–'}</span>
-      <button type="button" class="kz-x" data-k="ci-del" data-n="${i}" title="ลบตัวชี้วัด">✕</button></div>`; };
-  return `<h3 class="kc-h">สูตรตัวชี้วัด<small>ผลตัวอย่าง = เดือน ${mEsc(kpiMonthLbl(kpiYm))}</small></h3>
-    <div class="ci">${c.dz.length ? `<div class="kpi-dzbar ci-gb">${chip('pi', '🩹 แผลกดทับ')}${c.dz.map(x => chip(x.id, mEsc(x.name || 'ไม่มีชื่อ'))).join('')}</div>` : ''}
-      <div class="ci-h"><span>ลำดับ</span><span>ตัวชี้วัด · หน่วย</span><span>สูตร = ตัวตั้ง ÷ ตัวหาร × ตัวคูณ</span><span>เป้าหมาย</span><span>ผลเดือนนี้</span><span></span></div>
-      ${L.length ? L.map(row).join('') : '<div class="kpi-empty">ยังไม่มีตัวชี้วัด · กด ＋ เพิ่ม</div>'}
-      <div class="kz-foot"><button type="button" class="kpi-b pri" data-k="ci-add">＋ เพิ่มตัวชี้วัด</button><button type="button" class="kpi-b" data-k="ci-reset">↺ สูตรเริ่มต้นของ${g === 'pi' ? 'แผลกดทับ' : 'โรคนี้'}</button>${g === 'pi' ? '<small class="kc-sub in">{RK} = เกณฑ์ Braden กลุ่มเสี่ยงที่ตั้งไว้</small>' : ''}</div></div>`;
-}
-function kpiCiInput(el) {
-  const c = kpiCfgD(), L = kpiCiEnsure(c, kpiCfgG), d = L[+el.dataset.n], f = el.dataset.ci; if (!d) return; kpiCfgDirty = true;
-  if (f === 't') d.t = el.value; else if (f === 'u') d.u = el.value;
-  else if (f === 'num') d.num = el.value; else if (f === 'den') d.den = el.value || ''; else if (f === 'mul') d.mul = +el.value;
-  else if (f === 'gop') { const [op, on] = el.value.split(':'); const g0 = d.g || {}; d.g = op === 'info' ? { op: 'info', tx: g0.tx || '' } : { op, on, x: g0.x != null && g0.x !== '' ? g0.x : (op === 'ge' && on === 'p' ? 'G' : 0) }; }
-  else if (f === 'gx') d.g = Object.assign({}, d.g, { x: el.value === '' ? '' : Number(el.value) });
-  else if (f === 'gtx') d.g = Object.assign({}, d.g, { tx: el.value });
-  if (el.tagName === 'SELECT') renderKpi();
-}
-function kpiCiAct(k, el) {
-  const c = kpiCfgD();
-  if (k === 'ci-g') { kpiCfgG = el.dataset.v; return renderKpi(); }
-  const L = kpiCiEnsure(c, kpiCfgG), i = +el.dataset.n, z = kpiCfgG === 'pi' ? null : c.dz.find(x => x.id === kpiCfgG), cnt = kpiCntL(kpiCfgG, z);
-  if (k === 'ci-add') L.push({ id: kpiUid('k'), t: '', u: 'ร้อยละ', num: (cnt[0] || [''])[0], den: (cnt[1] || [''])[0], mul: 100, g: { op: 'ge', on: 'p', x: 'G' } });
-  else if (k === 'ci-del') L.splice(i, 1);
-  else if (k === 'ci-up' && i > 0) L.splice(i - 1, 0, L.splice(i, 1)[0]);
-  else if (k === 'ci-dn' && i < L.length - 1) L.splice(i + 1, 0, L.splice(i, 1)[0]);
-  else if (k === 'ci-reset') delete c.ind[kpiCfgG];
-  kpiCfgDirty = true; renderKpi();
-}
-function kpiCiCheck(c) {   // คืนข้อความผิดพลาด หรือ ''
-  const ind = {};
-  for (const g of Object.keys(c.ind || {})) { if (g !== 'pi' && !c.dz.some(z => z.id === g)) continue; const z = g === 'pi' ? null : c.dz.find(x => x.id === g), keys = new Set(kpiCntL(g, z).map(x => x[0])), nmg = g === 'pi' ? 'แผลกดทับ' : z.name;
-    for (const [i, d] of c.ind[g].entries()) { d.t = String(d.t || '').trim(); d.u = String(d.u || '').trim();
-      if (!d.t) return `สูตร ${nmg} ข้อ ${i + 1}: ใส่ชื่อตัวชี้วัด`;
-      if (!keys.has(d.num) || (d.den && !keys.has(d.den))) return `สูตร ${nmg} · "${d.t}": ตัวตั้ง / ตัวหารไม่ถูกต้อง (หัวข้ออาจถูกลบ) · เลือกใหม่`;
-      if (d.den && d.den === d.num) return `สูตร ${nmg} · "${d.t}": ตัวตั้งกับตัวหารต้องไม่ซ้ำกัน`;
-      const gg = d.g || { op: 'info' }; if (gg.op !== 'info' && gg.x !== 'G' && !Number.isFinite(+gg.x)) return `สูตร ${nmg} · "${d.t}": ใส่ค่าเป้าหมาย`;
-      if (gg.op !== 'info' && gg.on === 'p' && !d.den) return `สูตร ${nmg} · "${d.t}": เป้าหมายแบบ "ผล" ต้องมีตัวหาร · หรือเลือก "ตัวตั้ง ≤ / ≥"`; }
-    ind[g] = c.ind[g]; }
-  c.ind = ind; return '';
 }
 async function kpiLibDlg() {   /* .729: เลือกหลายรายการจากคลัง */
   const c = kpiCfgD(), has = new Set(c.dz.map(z => z.name.trim().toLowerCase())), cats = [...new Set(KPI_DZ_LIB.map(z => z.cat))];
@@ -12838,8 +12833,10 @@ async function kpiCfgSave() {
     for (const it of z.items) { it.label = it.label.trim(); if (it.type === 'choice' && (it.opts || []).length < 2) return e(`"${z.name} · ${it.label}" ต้องมีตัวเลือกอย่างน้อย 2 ตัว`);
       const g = it.tg || {}; if (g.op && !Number.isFinite(+g.a)) return e(`"${z.name} · ${it.label}" ใส่ค่าเป้าหมายให้ครบ`); if (g.op === 'bt' && !Number.isFinite(+g.b)) return e(`"${z.name} · ${it.label}" ใส่ช่วงเป้าหมายให้ครบ`); } }
   if (new Set(c.dz.map(z => z.name.toLowerCase())).size !== c.dz.length) return e('ชื่อโรค / ภาวะซ้ำกัน');
-  { const m = kpiCiCheck(c); if (m) return e(m); }
-  const oi = Object.assign({}, state.orgInfo || {}); oi.kpiCfg = { bi: c.bi, brk: c.brk, svy: c.svy, br: c.br, acute: c.acute, heal: c.heal, every: c.every, goal: c.goal, dz: c.dz, ind: c.ind };
+  const stOk = Object.values(c.stroke || KC_STROKE_DEF).every(Number.isFinite);
+  const smOk = Object.values(c.stemi || KC_STEMI_DEF).every(Number.isFinite);
+  if (!stOk || !smOk) return e('กรอกตัวเลขเกณฑ์ Stroke HA และ STEMI/ACS ให้ครบทุกช่อง');
+  const oi = Object.assign({}, state.orgInfo || {}); oi.kpiCfg = { bi: c.bi, brk: c.brk, svy: c.svy, br: c.br, acute: c.acute, heal: c.heal, every: c.every, goal: c.goal, stroke: c.stroke, stemi: c.stemi, dz: c.dz, ind: {} };
   state.orgInfo = oi; state.dirty = true;
   try { await persistAll(); kpiCfgDirty = false; kpiCfgDraft = null; showSuccess('บันทึกการตั้งค่าแล้ว'); } catch (x) { return showError('บันทึกไม่สำเร็จ', mEsc(x.message || String(x))); }
   renderKpi();
@@ -13144,7 +13141,7 @@ async function kpiExportStrokeXlsx() {
     months.push({ m, yBE, lbl: THAI_MONTHS_SHORT_DOT[m - 1] + '-' + String(yBE).slice(-2), c: kpiStrokeCalcRange(kpiRange({ yBE, m })) });
   }
   const fyR = { lo: kpiIso(fy - 1 - 543, 10, 1), hi: kpiIso(fy - 543, 9, 30) }, Y = kpiStrokeCalcRange(fyR);
-  const fv = (v, pct, dec) => v == null ? '' : pct ? (Number.isInteger(v) ? v : +v.toFixed(1)) + '%' : dec ? +v.toFixed(1) : v;
+  const sc = KC().stroke, fv = (v, pct, dec) => v == null ? '' : pct ? (Number.isInteger(v) ? v : +v.toFixed(1)) + '%' : dec ? +v.toFixed(1) : v;
   const IND = [
     ['H', 'หมวดที่ 1: ข้อมูลปริมาณบริการและประสิทธิภาพการใช้เตียง (Service Profile & Bed Utilization)'],
     ['1.1', 'ผู้ป่วย Stroke ทั้งหมดที่รับไว้รักษา (Admit) (ราย)', 'ติดตามแนวโน้ม', c => c.n, false, false, null, 'HA III-1 ปริมาณบริการผู้ป่วยใน'],
@@ -13153,43 +13150,43 @@ async function kpiExportStrokeXlsx() {
     ['1.4', 'ผู้ป่วยรับกลับฟื้นฟู (Step-down care จาก รพ.ชลบุรี) (ราย)', 'ติดตามแนวโน้ม', c => c.step, false, false, null, 'เครือข่ายบริการไร้รอยต่อ'],
     ['1.5', 'ผู้ป่วย Recurrent Stroke (เป็นซ้ำ) (ราย)', 'ลดลง', c => c.rec, false, false, null, 'HA III-4 การป้องกันการกลับเป็นซ้ำ'],
     ['1.6', 'ผลรวมวันนอนสะสม (Bed-days) (วัน)', '-', c => c.bedDays, false, false, null, 'บริหารจัดการเตียงหอผู้ป่วย'],
-    ['1.7', 'ระยะเวลาวันนอนเฉลี่ย (ALOS) (วัน)', '≤ 4.0 วัน', c => c.alos, false, true, v => v <= 4, 'เกณฑ์ประสิทธิภาพการใช้เตียง'],
+    ['1.7', 'ระยะเวลาวันนอนเฉลี่ย (ALOS) (วัน)', `≤ ${sc.alos} วัน`, c => c.alos, false, true, v => v <= sc.alos, 'เกณฑ์ประสิทธิภาพการใช้เตียง'],
     ['H', 'หมวดที่ 2: ระบบ Stroke Fast-track และการรักษาเฉพาะโรค (Acute Stroke Care & rt-PA Network)'],
-    ['2.1', 'ร้อยละ Ischemic Stroke ที่มาถึง รพ. ภายใน 4.5 ชม. (%)', '≥ 40%', c => c.on45Pct, true, false, v => v >= 40, 'ตรวจราชการ สธ. / Service Plan'],
+    ['2.1', `ร้อยละ Ischemic Stroke ที่มาถึง รพ. ภายใน ${sc.onsetH} ชม. (%)`, `≥ ${sc.on45Pct}%`, c => c.on45Pct, true, false, v => v >= sc.on45Pct, 'ตรวจราชการ สธ. / Service Plan'],
     ['2.2', 'จำนวนผู้ป่วย Stroke ที่ได้รับยา rt-PA (ราย)', 'ติดตามแนวโน้ม', c => c.rtpa, false, false, null, 'Service Plan เขตสุขภาพ'],
-    ['2.3', 'ร้อยละผู้ป่วย Ischemic Stroke ที่ได้รับยา rt-PA (%)', '≥ 10%', c => c.rtpaPct, true, false, v => v >= 10, 'ตัวชี้วัดกระทรวงสาธารณสุข'],
-    ['2.4', 'Door to Needle Time (DTN) ≤ 60 นาที (%)', '≥ 80%', c => c.dtn60Pct, true, false, v => v >= 80, 'Service Plan Stroke Fast-track'],
-    ['2.5', 'Door to Needle Time (DTN) ≤ 45 นาที (%)', '≥ 50%', c => c.dtn45Pct, true, false, v => v >= 50, 'มาตรฐานความเป็นเลิศระดับสากล'],
-    ['2.6', 'ระยะเวลาเฉลี่ย Door to Needle Time (นาที)', '≤ 45 นาที', c => c.dtnAvg, false, true, v => v <= 45, 'ความรวดเร็วในการเปิดหลอดเลือด'],
-    ['2.7', 'ระยะเวลาเฉลี่ยรายงานผล Lab (Door to Lab) (นาที)', '≤ 30 นาที', c => c.labAvg, false, true, v => v <= 30, 'ประสิทธิภาพระบบสนับสนุน รพ.'],
-    ['2.8', 'ร้อยละการเกิด Bleeding หลังได้รับยา rt-PA (%)', '≤ 6%', c => c.bleedPct, true, false, v => v <= 6, 'HA III-3 เฝ้าระวังยาความเสี่ยงสูง'],
+    ['2.3', 'ร้อยละผู้ป่วย Ischemic Stroke ที่ได้รับยา rt-PA (%)', `≥ ${sc.rtpaPct}%`, c => c.rtpaPct, true, false, v => v >= sc.rtpaPct, 'ตัวชี้วัดกระทรวงสาธารณสุข'],
+    ['2.4', 'Door to Needle Time (DTN) ≤ 60 นาที (%)', `≥ ${sc.dtn60Pct}%`, c => c.dtn60Pct, true, false, v => v >= sc.dtn60Pct, 'Service Plan Stroke Fast-track'],
+    ['2.5', 'Door to Needle Time (DTN) ≤ 45 นาที (%)', `≥ ${sc.dtn45Pct}%`, c => c.dtn45Pct, true, false, v => v >= sc.dtn45Pct, 'มาตรฐานความเป็นเลิศระดับสากล'],
+    ['2.6', 'ระยะเวลาเฉลี่ย Door to Needle Time (นาที)', `≤ ${sc.dtnAvg} นาที`, c => c.dtnAvg, false, true, v => v <= sc.dtnAvg, 'ความรวดเร็วในการเปิดหลอดเลือด'],
+    ['2.7', 'ระยะเวลาเฉลี่ยรายงานผล Lab (Door to Lab) (นาที)', `≤ ${sc.labAvg} นาที`, c => c.labAvg, false, true, v => v <= sc.labAvg, 'ประสิทธิภาพระบบสนับสนุน รพ.'],
+    ['2.8', 'ร้อยละการเกิด Bleeding หลังได้รับยา rt-PA (%)', `≤ ${sc.bleedPct}%`, c => c.bleedPct, true, false, v => v <= sc.bleedPct, 'HA III-3 เฝ้าระวังยาความเสี่ยงสูง'],
     ['2.9', 'การเข้าถึง Mechanical Thrombectomy (ราย)', 'ตามข้อบ่งชี้', c => c.mt, false, false, null, 'เครือข่ายส่งต่อระดับสูง'],
-    ['2.10', 'ระยะเวลาเฉลี่ยส่งต่อไป รพ.ศูนย์ (Door to Refer) (นาที)', '≤ 60 นาที', c => c.refAvg, false, true, v => v <= 60, 'เกณฑ์การส่งต่อภาวะวิกฤต'],
+    ['2.10', 'ระยะเวลาเฉลี่ยส่งต่อไป รพ.ศูนย์ (Door to Refer) (นาที)', `≤ ${sc.refAvg} นาที`, c => c.refAvg, false, true, v => v <= sc.refAvg, 'เกณฑ์การส่งต่อภาวะวิกฤต'],
     ['H', 'หมวดที่ 3: การประเมินความเสี่ยงและโรคร่วม (Risk Profile & Secondary Prevention)'],
     ['3.1', 'ผู้ป่วยที่มีโรคความดันโลหิตสูง (HT) ร่วมด้วย (ราย)', 'ติดตาม', c => c.ht, false, false, null, 'การคัดกรองปัจจัยเสี่ยงหลัก'],
     ['3.2', 'ผู้ป่วยที่มีโรคเบาหวาน (DM) ร่วมด้วย (ราย)', 'ติดตาม', c => c.dm, false, false, null, 'การคัดกรองปัจจัยเสี่ยงหลัก'],
     ['3.3', 'ผู้ป่วยที่มีทั้ง HT และ DM ร่วมกัน (ราย)', 'ติดตาม', c => c.htdm, false, false, null, 'กลุ่มโรคร่วมความเสี่ยงสูง'],
     ['3.4', 'ผู้ป่วยที่มีโรคหัวใจร่วมด้วย (Heart Disease) (ราย)', 'ติดตาม', c => c.hd, false, false, null, 'เฝ้าระวัง Cardioembolic stroke'],
     ['3.5', 'ผู้ป่วยที่มีภาวะน้ำหนักเกิน (BMI > 25) (ราย)', 'ติดตาม', c => c.bmi, false, false, null, 'การวางแผนโภชนาการก่อนกลับ'],
-    ['3.6', 'ผู้สูบบุหรี่ที่ได้รับการส่งต่อคลินิกเลิกบุหรี่ (%)', '100%', c => c.quitPct, true, false, v => v >= 100, 'HA III-4 การสร้างเสริมสุขภาพ'],
+    ['3.6', 'ผู้สูบบุหรี่ที่ได้รับการส่งต่อคลินิกเลิกบุหรี่ (%)', `${sc.quitPct}%`, c => c.quitPct, true, false, v => v >= sc.quitPct, 'HA III-4 การสร้างเสริมสุขภาพ'],
     ['H', 'หมวดที่ 4: คุณภาพการพยาบาลและความปลอดภัยในหอผู้ป่วย (SIMPLE)'],
-    ['4.1', 'อัตราการคัดกรองการกลืนก่อนให้อาหาร/น้ำ/ยา (%)', '100%', c => c.swalPct, true, false, v => v >= 100, 'HA III-3 Dysphagia Guideline'],
-    ['4.2', 'อัตราได้รับการประเมิน/ทำกายภาพบำบัด ≤ 72 ชม. (%)', '≥ 90%', c => c.ptPct, true, false, v => v >= 90, 'Service Plan เวชศาสตร์ฟื้นฟู'],
-    ['4.3', 'อัตราได้รับสุขศึกษาโรคหลอดเลือดสมองขณะนอน รพ. (%)', '100%', c => c.eduPct, true, false, v => v >= 100, 'HA III-4 การเสริมพลังผู้ป่วย/ญาติ'],
+    ['4.1', 'อัตราการคัดกรองการกลืนก่อนให้อาหาร/น้ำ/ยา (%)', `${sc.swalPct}%`, c => c.swalPct, true, false, v => v >= sc.swalPct, 'HA III-3 Dysphagia Guideline'],
+    ['4.2', 'อัตราได้รับการประเมิน/ทำกายภาพบำบัด ≤ 72 ชม. (%)', `≥ ${sc.ptPct}%`, c => c.ptPct, true, false, v => v >= sc.ptPct, 'Service Plan เวชศาสตร์ฟื้นฟู'],
+    ['4.3', 'อัตราได้รับสุขศึกษาโรคหลอดเลือดสมองขณะนอน รพ. (%)', `${sc.eduPct}%`, c => c.eduPct, true, false, v => v >= sc.eduPct, 'HA III-4 การเสริมพลังผู้ป่วย/ญาติ'],
     ['4.4', 'การเกิดปอดอักเสบจากการสำลักใน Ward (Pneumonia) (ราย)', '0 ราย', c => c.pneu, false, false, v => v === 0, 'Patient Safety: Infection Control'],
     ['4.5', 'การติดเชื้อทางเดินปัสสาวะใน Ward (CAUTI) (ราย)', '0 ราย', c => c.cauti, false, false, v => v === 0, 'Patient Safety: CAUTI Bundle'],
     ['4.6', 'การเกิดแผลกดทับระดับ 2 ขึ้นไปใน Ward (Bedsore) (ราย)', '0 ราย', c => c.pi2, false, false, v => v === 0, 'HA III-3 มาตรฐานการพยาบาล'],
     ['4.7', 'ผู้ป่วยพลัดตกหกล้มขณะนอน รพ. (Fall) (ราย)', '0 ราย', c => c.fall, false, false, v => v === 0, 'Patient Safety: Fall Prevention'],
-    ['4.8', 'อัตราตายผู้ป่วย Ischemic Stroke ในหอผู้ป่วย (%)', '< 5%', c => c.deadIschPct, true, false, v => v < 5, 'HA III-5 ผลลัพธ์ทางคลินิก'],
+    ['4.8', 'อัตราตายผู้ป่วย Ischemic Stroke ในหอผู้ป่วย (%)', `< ${sc.deadIschPct}%`, c => c.deadIschPct, true, false, v => v < sc.deadIschPct, 'HA III-5 ผลลัพธ์ทางคลินิก'],
     ['4.9', 'ผู้ป่วยเสียชีวิตที่ได้รับการดูแลระยะประคับประคอง (Z515) (ราย)', 'ติดตาม', c => c.palli, false, false, null, 'HA III-3 Palliative Care'],
     ['4.10', 'อัตรา Re-admit ด้วย Stroke เดิมใน 28 วัน (ราย)', '0 ราย', c => c.readm, false, false, v => v === 0, 'HA III-5 ประสิทธิภาพก่อนจำหน่าย'],
     ['H', 'หมวดที่ 5: ผลลัพธ์ทางคลินิกและการดูแลต่อเนื่องเชื่อมโยงชุมชน (Outcomes & IMC/COC)'],
-    ['5.1', 'อัตราความพิการลดลงหรือคงที่ (BI จำหน่าย - แรกรับ ≥ 0) (%)', '≥ 85%', c => c.biPct, true, false, v => v >= 85, 'HA III-5 Functional Recovery'],
-    ['5.2', 'อัตราความรุนแรงลดลงหรือคงที่ (NIHSS จำหน่าย - แรกรับ ≤ 0) (%)', '≥ 80%', c => c.nihPct, true, false, v => v >= 80, 'HA III-5 อาการทางระบบประสาท'],
-    ['5.3', 'อัตราความทุพพลภาพลดลงหรือคงที่ (mRS จำหน่าย - แรกรับ ≤ 0) (%)', '≥ 80%', c => c.mrsPct, true, false, v => v >= 80, 'Service Plan Stroke Outcome'],
+    ['5.1', 'อัตราความพิการลดลงหรือคงที่ (BI จำหน่าย - แรกรับ ≥ 0) (%)', `≥ ${sc.biPct}%`, c => c.biPct, true, false, v => v >= sc.biPct, 'HA III-5 Functional Recovery'],
+    ['5.2', 'อัตราความรุนแรงลดลงหรือคงที่ (NIHSS จำหน่าย - แรกรับ ≤ 0) (%)', `≥ ${sc.nihPct}%`, c => c.nihPct, true, false, v => v >= sc.nihPct, 'HA III-5 อาการทางระบบประสาท'],
+    ['5.3', 'อัตราความทุพพลภาพลดลงหรือคงที่ (mRS จำหน่าย - แรกรับ ≤ 0) (%)', `≥ ${sc.mrsPct}%`, c => c.mrsPct, true, false, v => v >= sc.mrsPct, 'Service Plan Stroke Outcome'],
     ['5.4', 'จำนวนผู้ป่วยส่งเข้าสู่ระบบ Intermediate Care (IMC) (ราย)', 'ติดตาม', c => c.imc, false, false, null, 'นโยบาย สธ. การดูแลระยะกลาง'],
-    ['5.5', 'อัตราการส่งต่อเยี่ยมบ้าน (COC) (%)', '100%', c => c.cocPct, true, false, v => v >= 100, 'HA III-4 การดูแลต่อเนื่องไร้รอยต่อ'],
-    ['5.6', 'อัตราได้รับการตอบกลับการเยี่ยมบ้านจาก รพ.สต./ชุมชน (%)', '≥ 80%', c => c.cocRepPct, true, false, v => v >= 80, 'ความร่วมมือระดับปฐมภูมิ']
+    ['5.5', 'อัตราการส่งต่อเยี่ยมบ้าน (COC) (%)', `${sc.cocPct}%`, c => c.cocPct, true, false, v => v >= sc.cocPct, 'HA III-4 การดูแลต่อเนื่องไร้รอยต่อ'],
+    ['5.6', 'อัตราได้รับการตอบกลับการเยี่ยมบ้านจาก รพ.สต./ชุมชน (%)', `≥ ${sc.cocRepPct}%`, c => c.cocRepPct, true, false, v => v >= sc.cocRepPct, 'ความร่วมมือระดับปฐมภูมิ']
   ];
   const s1Rows = [
     { h: 28, c: [cell(`สรุปตัวชี้วัดคุณภาพการดูแลผู้ป่วยโรคหลอดเลือดสมอง ${O.ward || 'หอผู้ป่วย'} ปีงบประมาณ ${fy}`, TT)] },
